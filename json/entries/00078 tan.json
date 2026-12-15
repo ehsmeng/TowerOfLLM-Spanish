@@ -30,9 +30,9 @@
         },
         {
           "text": "¿Por qué estás tan solo?",
-          "en": "Why are you all on your own?",
+          "en": "Why are you so alone?",
           "grammar_notes": [],
-          "review": "'Tan solo' here means 'so alone', but the same entry teaches 'tan solo' as 'just/only', and the translation 'all on your own' drops the 'so', so learners may confuse the two; consider 'Why are you so alone?' or a different adjective/adverb after tan."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Estoy tan bien en casa que no quiero hacer nada.",
