@@ -31,9 +31,9 @@
         },
         {
           "text": "Ella es Ana.",
-          "en": "This is Ana.",
+          "en": "She's Ana.",
           "grammar_notes": [],
-          "review": "'Ella es Ana' means 'She's Ana'; 'This is Ana' would be 'Esta es Ana', so the translation misleads learners about ella. Suggested fix: 'She's Ana.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "No es Norah; es Elena.",

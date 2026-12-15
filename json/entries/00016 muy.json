@@ -35,9 +35,9 @@
         },
         {
           "text": "Está muy bien aquí.",
-          "en": "He's very happy here.",
+          "en": "He's doing very well here.",
           "grammar_notes": [],
-          "review": "'Está muy bien aquí' means 'He's doing very well here' or 'It's very nice here'; 'very happy' over-interprets it. Suggested fix: 'He's doing very well here.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Laura está muy bien en Madrid.",
