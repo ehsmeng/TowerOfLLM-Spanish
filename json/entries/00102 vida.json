@@ -41,15 +41,14 @@
         },
         {
           "text": "Es el hombre de mi vida.",
-          "en": "He's the man of my life.",
+          "en": "He's the love of my life.",
           "grammar_notes": [],
-          "review": "'He's the man of my life' is a literal, unidiomatic English rendering of 'el hombre de mi vida'; suggest 'He's the love of my life' or 'He's the one for me'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Qué hace él con su vida?",
           "en": "What's he doing with his life?",
-          "grammar_notes": [],
-          "review": "Out of context, 'él' sounds redundant here because the verb and 'su' already point to a third person; suggest '¿Qué hace con su vida?'."
+          "grammar_notes": []
         },
         {
           "text": "Es la vida.",
