@@ -29,9 +29,9 @@
         },
         {
           "text": "Ella no; yo sí.",
-          "en": "Not her; me, yes.",
+          "en": "She doesn't; I do.",
           "grammar_notes": [],
-          "review": "The English 'Not her; me, yes.' is unidiomatic; something like 'Not her, but me.' or 'She doesn't; I do.' would read better."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     }

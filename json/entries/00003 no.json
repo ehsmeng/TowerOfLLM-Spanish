@@ -16,8 +16,7 @@
           "en": "He's not in.",
           "grammar_notes": [
             "negation.no"
-          ],
-          "review": "'No está.' is the first sentence with a dropped subject pronoun ('He's not in'), but the subject_pronoun.dropped note only appears at entry 6; consider attaching it here."
+          ]
         },
         {
           "text": "Antonio no está.",
