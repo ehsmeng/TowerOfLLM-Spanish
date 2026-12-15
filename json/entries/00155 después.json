@@ -34,10 +34,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Poco después, ella se fue.",
+          "text": "Poco después, se fue.",
           "en": "Shortly afterwards, she left.",
           "grammar_notes": [],
-          "review": "The subject pronoun 'ella' sounds redundant here; 'Poco después, se fue.' is more natural."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Tres años después, se fue a Roma.",

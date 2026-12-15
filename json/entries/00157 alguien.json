@@ -54,10 +54,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Ella está con alguien.",
-          "en": "She's seeing someone.",
+          "text": "Está con alguien.",
+          "en": "She's with someone.",
           "grammar_notes": [],
-          "review": "'She's seeing someone' reads a romantic meaning into a neutral sentence; translate literally as 'She's with someone.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Alguien hizo esto, pero ¿quién?",
