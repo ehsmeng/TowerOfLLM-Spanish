@@ -25,9 +25,9 @@
         },
         {
           "text": "Porque no.",
-          "en": "Because I don't want to.",
+          "en": "Because I said so.",
           "grammar_notes": [],
-          "review": "'Porque no' is the negative of 'Porque sí' and means 'Just because (not)' or 'Because I said so'; 'Because I don't want to' adds a reason the Spanish doesn't give. Suggest 'Just because not.' or 'Because I said no.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "No tengo coche porque no tengo dinero.",
