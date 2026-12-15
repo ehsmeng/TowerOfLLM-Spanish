@@ -55,10 +55,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Hay personas para todo.",
-          "en": "It takes all sorts.",
+          "text": "Hay personas que no tienen casa.",
+          "en": "There are people who don't have a home.",
           "grammar_notes": [],
-          "review": "The set idiom for 'It takes all sorts' is 'Hay gente para todo'; 'Hay personas para todo' sounds unidiomatic."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Ahora hay menos personas que antes.",

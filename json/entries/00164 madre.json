@@ -38,10 +38,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Ayer estaba con mi madre.",
-          "en": "Yesterday I was with my mother.",
+          "text": "Ayer estaba con mi madre cuando Pedro me dijo eso.",
+          "en": "Yesterday I was with my mother when Pedro told me that.",
           "grammar_notes": [],
-          "review": "For a completed stretch of time yesterday, Spain uses 'Ayer estuve con mi madre'; 'estaba' only works as background to another event (e.g. 'when you called')."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Ayer fue a ver a su madre.",

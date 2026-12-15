@@ -20,10 +20,10 @@
           ]
         },
         {
-          "text": "Ellos no tienen dinero.",
+          "text": "No tienen dinero.",
           "en": "They don't have any money.",
           "grammar_notes": [],
-          "review": "'Ellos' sounds redundant here with no contrast in context, and the entry is tienen rather than ellos; prefer 'No tienen dinero.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Tienen dinero?",

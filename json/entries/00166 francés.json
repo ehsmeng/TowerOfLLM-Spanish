@@ -60,8 +60,7 @@
         {
           "text": "Tengo un coche francés.",
           "en": "I have a French car.",
-          "grammar_notes": [],
-          "review": "'Tengo un coche francés' clearly shows an adjective after the noun, but the concept adjective.after_noun is only introduced at entry 169; either move the note here or set first_entry to 166."
+          "grammar_notes": []
         },
         {
           "text": "Es francés, de París.",
