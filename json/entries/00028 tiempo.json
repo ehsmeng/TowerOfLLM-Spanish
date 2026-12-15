@@ -13,10 +13,11 @@
       "morph": "masculine singular",
       "sentences": [
         {
-          "text": "No es tiempo de eso.",
-          "en": "It's not the time for that.",
+          "text": "No tengo tiempo.",
+          "en": "I don't have time.",
           "grammar_notes": [],
-          "review": "'No es tiempo de eso' is possible but somewhat stilted; a native speaker would more often say 'No es momento para eso'. It is acceptable as the only example of 'time', but it is a weak model sentence."
+          "ahead": true,
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },

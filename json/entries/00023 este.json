@@ -56,9 +56,9 @@
         },
         {
           "text": "Este es Juan y está en mi casa.",
-          "en": "This is Juan, and he's staying at my place.",
+          "en": "This is Juan, and he's at my place.",
           "grammar_notes": [],
-          "review": "'está en mi casa' just means 'he's at my place/house'; 'he's staying at my place' adds a meaning the Spanish doesn't have and may mislead learners. Suggest: 'This is Juan, and he's at my place.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Y este? ¿Qué es?",

@@ -49,10 +49,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Es tu casa, pero esta es mi casa.",
-          "en": "It's your house, but this is my house.",
+          "text": "Esta es tu casa, pero no es mi casa.",
+          "en": "This is your house, but it isn't my house.",
           "grammar_notes": [],
-          "review": "'Es tu casa, pero esta es mi casa' sounds contradictory and works only in an odd context. Suggest dropping it or replacing it with something like 'Esta es tu casa, pero no es mi casa.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     }

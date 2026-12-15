@@ -74,9 +74,9 @@
         },
         {
           "text": "Esta es Sandra; está en mi casa.",
-          "en": "This is Sandra; she's staying at my place.",
+          "en": "This is Sandra; she's at my place.",
           "grammar_notes": [],
-          "review": "Same over-translation: 'está en mi casa' is 'she's at my place', not 'she's staying at my place'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     }
