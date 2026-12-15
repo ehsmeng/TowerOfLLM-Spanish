@@ -45,10 +45,10 @@
           "grammar_notes": []
         },
         {
-          "text": "María está en Madrid de vez en cuando.",
-          "en": "María is in Madrid from time to time.",
+          "text": "María solo está en casa de vez en cuando.",
+          "en": "María is only home from time to time.",
           "grammar_notes": [],
-          "review": "'Estar en Madrid de vez en cuando' is slightly odd for occasional visits; natives would say 'María va a Madrid de vez en cuando', though that needs a word not yet taught."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },

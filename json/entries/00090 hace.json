@@ -44,9 +44,9 @@
         },
         {
           "text": "Él lo hace todo.",
-          "en": "He does everything.",
+          "en": "He's the one who does everything.",
           "grammar_notes": [],
-          "review": "'Él' is contrastive here ('HE is the one who does everything'), but the translation 'He does everything' hides that; drop 'Él' or render it as 'He's the one who does everything.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Qué hace Ana en Roma?",
