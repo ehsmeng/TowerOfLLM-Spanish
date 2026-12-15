@@ -55,10 +55,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Soy el que está en tu casa.",
-          "en": "I'm the one who's at your house.",
+          "text": "Yo soy de aquí, pero ella no.",
+          "en": "I'm from here, but she isn't.",
           "grammar_notes": [],
-          "review": "'Soy el que está en tu casa' only makes sense in an unusual context, such as identifying yourself on the phone, so it reads oddly as a standalone example; consider replacing it."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Es que yo no soy de aquí.",

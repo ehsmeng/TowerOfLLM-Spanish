@@ -63,10 +63,10 @@
           "grammar_notes": []
         },
         {
-          "text": "No tiene nada; está muy bien.",
-          "en": "There's nothing wrong with you (formal); you're very well.",
+          "text": "¿Qué tiene? ¿No está bien?",
+          "en": "What's wrong? Aren't you well? (formal)",
           "grammar_notes": [],
-          "review": "Nothing in 'No tiene nada; está muy bien' points to usted, so it naturally reads as 'he/she'; 'you're very well' is also unidiomatic English. Suggested fix: 'There's nothing wrong with you; you're fine (formal).' Alternatively, use a sentence that clearly addresses the listener."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },
