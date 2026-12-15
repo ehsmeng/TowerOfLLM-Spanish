@@ -73,10 +73,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Lo quería mucho.",
+          "text": "Ella lo quería mucho.",
           "en": "She loved him very much.",
           "grammar_notes": [],
-          "review": "Out of context, 'Lo quería mucho' reads just as naturally as first person ('I loved him very much'), so it is a weak example of the 3rd-person meaning; add an explicit subject, e.g. 'Ella lo quería mucho.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Qué quería?",

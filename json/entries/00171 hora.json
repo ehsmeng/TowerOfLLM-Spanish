@@ -69,11 +69,11 @@
         },
         {
           "text": "Ya es hora de comer.",
-          "en": "It's time to eat.",
+          "en": "It's time to eat now.",
           "grammar_notes": [
             "phrase.es_hora_de"
           ],
-          "review": "The translation drops the urgency of 'ya', which the grammar note itself points out; suggest 'It's about time we ate.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Es hora de ir a casa.",

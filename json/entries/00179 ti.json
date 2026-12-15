@@ -31,9 +31,9 @@
         },
         {
           "text": "¿A ti te gusta?",
-          "en": "Do you like it?",
+          "en": "Do YOU like it?",
           "grammar_notes": [],
-          "review": "'¿A ti te gusta?' adds emphasis or contrast that the plain 'Do you like it?' hides; suggest 'Do YOU like it?' or 'And you, do you like it?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "No es por ti.",
