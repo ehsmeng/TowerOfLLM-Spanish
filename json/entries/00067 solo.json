@@ -25,9 +25,9 @@
         },
         {
           "text": "Es solo eso.",
-          "en": "It's just that.",
+          "en": "That's all it is.",
           "grammar_notes": [],
-          "review": "The translation 'It's just that.' reads in English like the start of an excuse ('It's just that...'). Suggest 'It's only that.' or 'That's all it is.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "No es solo eso.",
@@ -78,10 +78,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Hoy como solo.",
-          "en": "Today I'm eating alone.",
+          "text": "Hoy estoy solo.",
+          "en": "I'm on my own today.",
           "grammar_notes": [],
-          "review": "'Como' is used as 'I eat' (comer), a meaning not taught with the known form 'como' ('like'), which may confuse learners."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "No estoy solo. Estoy con Marcus.",

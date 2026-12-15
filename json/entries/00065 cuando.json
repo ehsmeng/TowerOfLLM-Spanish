@@ -12,12 +12,12 @@
       "pos": "SCONJ",
       "sentences": [
         {
-          "text": "Cuando tengo tiempo, como en casa.",
-          "en": "When I have time, I eat at home.",
+          "text": "Cuando tengo tiempo, estoy con María.",
+          "en": "When I have time, I'm with María.",
           "grammar_notes": [
             "conjunction.cuando"
           ],
-          "review": "'Como' here is the verb comer ('I eat'), but the taught form 'como' is the 'like/how' word. Learners meet this homograph meaning with no explanation; consider avoiding it or adding a note."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Cuando estoy en casa, estoy bien.",
@@ -28,12 +28,6 @@
           "text": "Cuando Pedro está aquí, todo está bien.",
           "en": "When Pedro is here, everything is fine.",
           "grammar_notes": []
-        },
-        {
-          "text": "Cuando no hay tiempo, como aquí.",
-          "en": "When there's no time, I eat here.",
-          "grammar_notes": [],
-          "review": "'Como' is used as 'I eat' (comer), a meaning not taught with the known form 'como' ('like'), which may confuse learners."
         },
         {
           "text": "Eso fue cuando Antonio fue a París.",
