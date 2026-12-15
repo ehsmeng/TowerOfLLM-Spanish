@@ -103,10 +103,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Es mejor no hacer nada.",
-          "en": "It's better not to do anything.",
+          "text": "Mejor no hacer nada.",
+          "en": "Better not to do anything.",
           "grammar_notes": [],
-          "review": "In 'Es mejor no hacer nada', mejor is a predicative adjective after ser, not an adverb as the meaning's pos ADV says; consider moving it to the adjective meaning or replacing it with an elliptical example like 'Mejor no hacer nada.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },

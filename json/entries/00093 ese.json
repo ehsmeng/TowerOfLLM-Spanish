@@ -35,10 +35,10 @@
           "grammar_notes": []
         },
         {
-          "text": "En ese tiempo, Ana estaba en París.",
-          "en": "At that time, Ana was in Paris.",
+          "text": "Ese libro estaba en casa de Ana.",
+          "en": "That book was at Ana's house.",
           "grammar_notes": [],
-          "review": "'En ese tiempo' for 'at that time' sounds odd in Peninsular Spanish; Spain prefers 'en esa época' or 'en aquella época', or 'en ese momento' for a specific moment."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¡Ese hombre nunca está en casa!",

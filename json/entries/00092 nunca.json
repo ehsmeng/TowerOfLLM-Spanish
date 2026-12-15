@@ -60,9 +60,9 @@
         },
         {
           "text": "¡Eso nunca!",
-          "en": "Never that!",
+          "en": "That, never!",
           "grammar_notes": [],
-          "review": "'Never that!' is not natural English for '¡Eso nunca!'; use something like 'Never! Not that!' or 'That, never!'."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     }
