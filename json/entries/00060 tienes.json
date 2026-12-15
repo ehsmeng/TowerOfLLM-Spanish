@@ -58,10 +58,10 @@
           "grammar_notes": []
         },
         {
-          "text": "¿Qué tienes? ¿Estás bien?",
-          "en": "What's wrong? Are you okay?",
+          "text": "¿Qué tienes aquí?",
+          "en": "What have you got here?",
           "grammar_notes": [],
-          "review": "'¿Qué tienes?' meaning 'What's wrong?' is more typical of Latin America; in Spain people would say '¿Qué te pasa?'. Use another sentence or translate it literally ('What have you got?')."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },

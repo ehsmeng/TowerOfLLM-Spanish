@@ -35,10 +35,10 @@
           "grammar_notes": []
         },
         {
-          "text": "¡Te tengo!",
-          "en": "Got you!",
+          "text": "Sí, te quiero.",
+          "en": "Yes, I love you.",
           "grammar_notes": [],
-          "review": "'¡Te tengo!' for 'Got you!' sounds like a calque; in Spain the natural exclamation is '¡Te pillé!' or '¡Te he pillado!'. Consider replacing it or giving it a context such as a game."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Te quiero más que a nada.",
