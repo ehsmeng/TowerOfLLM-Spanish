@@ -43,9 +43,7 @@
         {
           "text": "Es Charlie; está en casa.",
           "en": "It's Charlie; he's at home.",
-          "grammar_notes": [
-            "ser_estar.contrast"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "¿Es aquí?",

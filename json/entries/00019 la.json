@@ -16,15 +16,13 @@
           "text": "La casa está en Madrid.",
           "en": "The house is in Madrid.",
           "grammar_notes": [
-            "article.definite"
+            "noun.gender"
           ]
         },
         {
           "text": "Sí, es la casa.",
           "en": "Yes, that's the house.",
-          "grammar_notes": [
-            "noun.gender"
-          ]
+          "grammar_notes": []
         },
         {
           "text": "La casa está muy bien.",
