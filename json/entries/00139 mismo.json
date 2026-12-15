@@ -76,9 +76,9 @@
         },
         {
           "text": "Yo mismo no lo sé.",
-          "en": "I don't know myself.",
+          "en": "I myself don't know.",
           "grammar_notes": [],
-          "review": "The English 'I don't know myself' is ambiguous and can read as 'I don't know who I am'; the Spanish means 'I myself don't know'. Suggested fix: 'I don't know myself either' or 'I myself don't know.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Usted mismo lo puede ver.",
