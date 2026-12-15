@@ -35,9 +35,9 @@
         },
         {
           "text": "¿Desde cuándo tienes perro?",
-          "en": "Since when have you had a dog?",
+          "en": "How long have you had a dog?",
           "grammar_notes": [],
-          "review": "'Since when have you had a dog?' sounds incredulous in English, while the Spanish is usually a neutral question; suggest 'How long have you had a dog?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Hasta cuándo vas a estar aquí?",

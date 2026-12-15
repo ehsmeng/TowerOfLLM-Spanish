@@ -43,10 +43,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Ellos son amigos de mi padre.",
+          "text": "Son amigos de mi padre.",
           "en": "They're friends of my father's.",
           "grammar_notes": [],
-          "review": "The subject pronoun Ellos sounds redundant without any contrast, and the entry is not ellos; suggest 'Son amigos de mi padre.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Marcus y Sandra son amigos desde hace años.",

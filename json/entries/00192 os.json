@@ -26,15 +26,15 @@
         },
         {
           "text": "No os puedo decir nada.",
-          "en": "I can't tell you anything.",
+          "en": "I can't tell you all anything.",
           "grammar_notes": [],
-          "review": "Os is always plural, but the translation 'I can't tell you anything' hides that in an entry meant to teach exactly that; use 'I can't tell you all anything.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Quién os dijo eso?",
-          "en": "Who told you that?",
+          "en": "Who told you all that?",
           "grammar_notes": [],
-          "review": "The plural address of os is lost in 'Who told you that?'; suggest 'Who told you all that?'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Os parece bien?",
@@ -43,9 +43,9 @@
         },
         {
           "text": "Os tengo que decir algo.",
-          "en": "I have to tell you something.",
+          "en": "I have to tell you all something.",
           "grammar_notes": [],
-          "review": "The plural address of os is lost in 'I have to tell you something'; suggest 'I have to tell you all something.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "¿Qué os parece la casa?",
@@ -59,9 +59,9 @@
         },
         {
           "text": "Ya os lo dijo Pablo.",
-          "en": "Pablo already told you.",
+          "en": "Pablo already told you all.",
           "grammar_notes": [],
-          "review": "The plural address of os is lost in 'Pablo already told you'; suggest 'Pablo already told you all.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },
