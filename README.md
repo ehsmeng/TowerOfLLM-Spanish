@@ -6,13 +6,12 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. The course teaches
 the Spanish of Spain.
 
-> **Status: in progress.** So far this repo holds the word list
-> ([`json/words.json`](json/words.json)), which ranks 5,000 forms in learning
-> order. The first book covers words 1 to 200; its sentences, PDF and audio
-> are not built yet.
+> **Status: in progress.** The first 200 words have their entries and book;
+> audio follows. The word list ([`json/words.json`](json/words.json)) already
+> ranks 5,000 forms in learning order.
 
-- **Book:** `first 200 spanish words.pdf` — the course as one printable PDF
-  (not yet built).
+- **Book:** `first 200 spanish words.pdf` — the course as one printable PDF,
+  with conjugation tables for the 20 most common verbs.
 - **Audio:** `audio/` — one mp3 per word: the word, then each example sentence
   in Spanish followed by its English translation (not yet built).
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
@@ -47,7 +46,7 @@ hub repo, [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
 ## Files
 
 Every word has a five-digit learning-order number and keeps it everywhere.
-When the course is built, the files will be:
+The files are (audio is not built yet):
 
 ```
 first 200 spanish words.pdf   the book
@@ -69,7 +68,7 @@ json/verbs.json               the most common verbs, fully conjugated (the book'
 ## How it is made
 
 The word list is counted by script from Spanish sentences; names are removed.
-The sentences, translations and notes will be written by an LLM (Claude) and
+The sentences, translations and notes were written by an LLM (Claude) and
 checked by script against the known-words rule. Mistakes can still slip
 through: corrections are welcome as issues on the
 [hub repo](https://github.com/ehsmeng/TowerOfLLM/issues).
