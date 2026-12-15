@@ -7,7 +7,7 @@
   "translation": "to the (a + el)",
   "meanings": [
     {
-      "gloss": "to the; (personal a +) the",
+      "gloss": "(personal a +) the; the one",
       "base": "a",
       "pos": "ADP",
       "morph": "contraction of a + el",
@@ -25,7 +25,7 @@
           "grammar_notes": []
         }
       ],
-      "notes": "REVIEW warning: The gloss promises 'to the', but every sentence under this meaning shows only personal a + el (al de Sevilla, al que tiene tiempo), so the directional sense is never shown. Add an ahead sentence such as 'Voy al centro', or narrow the gloss to the personal-a use."
+      "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
     },
     {
       "gloss": "al día: up to date",
