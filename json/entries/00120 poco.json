@@ -14,8 +14,7 @@
         {
           "text": "Un poco.",
           "en": "A little.",
-          "grammar_notes": [],
-          "review": "'Un poco' is first shown here (and in the next sentence) without the quantity.poco_un_poco note, which only appears on the third sentence; consider moving the note to the first sentence."
+          "grammar_notes": []
         },
         {
           "text": "Me gusta un poco.",
@@ -40,10 +39,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Ella es un poco como tú.",
-          "en": "She's a bit like you.",
+          "text": "María es un poco como tú.",
+          "en": "María is a bit like you.",
           "grammar_notes": [],
-          "review": "Subject pronoun 'Ella' sounds redundant without contrast; 'Es un poco como tú' is more natural."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },
@@ -81,10 +80,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Es muy poco.",
-          "en": "It's very little.",
+          "text": "Estoy poco en casa.",
+          "en": "I'm not at home much.",
           "grammar_notes": [],
-          "review": "'Es muy poco' uses poco as a quantity pronoun ('it's very little'), not as an adverb with a verb; it doesn't fit this meaning's gloss."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "Va poco a Madrid.",

@@ -25,9 +25,9 @@
         },
         {
           "text": "Voy antes.",
-          "en": "I'll go first.",
+          "en": "I'll go earlier.",
           "grammar_notes": [],
-          "review": "'Voy antes' means 'I'll go earlier / ahead', not really 'I'll go first' (which would be 'Voy yo primero'); suggest 'I'll go earlier.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     },

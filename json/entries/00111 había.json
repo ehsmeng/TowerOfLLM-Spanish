@@ -94,9 +94,9 @@
         },
         {
           "text": "No había que hacer nada.",
-          "en": "There was nothing to do.",
+          "en": "There was no need to do anything.",
           "grammar_notes": [],
-          "review": "'No había que hacer nada' means 'There was no need to do anything / You didn't have to do anything', not 'There was nothing to do' (that would be 'No había nada que hacer'); fix the translation."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         }
       ]
     }

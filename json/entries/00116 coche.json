@@ -46,9 +46,9 @@
         },
         {
           "text": "Voy a Madrid en coche.",
-          "en": "I'm driving to Madrid.",
+          "en": "I'm going to Madrid by car.",
           "grammar_notes": [],
-          "review": "'Voy a Madrid en coche' does not specify that the speaker is driving; 'I'm going to Madrid by car' is more accurate."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-15)"
         },
         {
           "text": "El coche es de Jorge.",
