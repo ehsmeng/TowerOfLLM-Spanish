@@ -13,8 +13,8 @@
       "morph": "masculine singular",
       "sentences": [
         {
-          "text": "¿Tienes un libro? —Sí, tengo uno.",
-          "en": "Do you have a book? —Yes, I have one.",
+          "text": "—¿Tienes un libro? —Sí, tengo uno.",
+          "en": "\"Do you have a book?\" \"Yes, I have one.\"",
           "grammar_notes": [
             "number.un_uno"
           ]

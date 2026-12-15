@@ -13,6 +13,12 @@
       "morph": "possessive, 1st person singular owner, plural",
       "sentences": [
         {
+          "text": "Mis amigos están en Madrid.",
+          "en": "My friends are in Madrid.",
+          "grammar_notes": [],
+          "ahead": true
+        },
+        {
           "text": "Tengo mis años.",
           "en": "I'm not that young anymore.",
           "grammar_notes": [
