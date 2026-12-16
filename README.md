@@ -6,14 +6,14 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. The course teaches
 the Spanish of Spain.
 
-> **Status: in progress.** The first 200 words have their entries and book;
-> audio follows. The word list ([`json/words.json`](json/words.json)) already
+> **Status: in progress.** The first 200 words have their entries, book
+> and audio. The word list ([`json/words.json`](json/words.json)) already
 > ranks 5,000 forms in learning order.
 
 - **Book:** `first 200 spanish words.pdf` — the course as one printable PDF,
   with conjugation tables for the 20 most common verbs.
 - **Audio:** `audio/` — one mp3 per word: the word, then each example sentence
-  in Spanish followed by its English translation (not yet built).
+  in Spanish followed by its English translation.
 - **Data:** [`json/`](json) — the same content as structured JSON, for apps,
   flashcard decks or your own tools.
 
@@ -46,7 +46,7 @@ hub repo, [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
 ## Files
 
 Every word has a five-digit learning-order number and keeps it everywhere.
-The files are (audio is not built yet):
+The files are:
 
 ```
 first 200 spanish words.pdf   the book
@@ -85,5 +85,11 @@ through: corrections are welcome as issues on the
   [Tatoeba](https://tatoeba.org) collection, licensed under
   [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only word
   counts were used; every course sentence is newly written.
+- **Audio** was generated with
+  [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox). The
+  synthetic Spanish voice is based on recordings from the
+  [Sharvard corpus](https://datashare.ed.ac.uk/handle/10283/574) (Aubanel,
+  García Lecumberri and Cooke, 2014), licensed under
+  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
