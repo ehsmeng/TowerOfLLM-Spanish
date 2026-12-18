@@ -33,10 +33,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Hoy no hay escuela.",
-          "en": "There's no school today.",
+          "text": "Hoy no voy a la escuela.",
+          "en": "I'm not going to school today.",
           "grammar_notes": [],
-          "review": "'Hoy no hay escuela' sounds Latin American; in Spain people say 'hoy no hay clase' or 'hoy no hay cole'. Consider a different sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
           "text": "Nuestra escuela está en Sevilla.",

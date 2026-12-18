@@ -61,9 +61,9 @@
         },
         {
           "text": "Lo debería haber hecho antes.",
-          "en": "I should have done it before.",
+          "en": "I should have done it sooner.",
           "grammar_notes": [],
-          "review": "Here 'antes' means 'sooner/earlier'; 'I should have done it before' is unnatural English. Suggest 'I should have done it sooner.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         }
       ]
     }

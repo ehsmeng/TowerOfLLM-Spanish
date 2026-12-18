@@ -50,10 +50,10 @@
           "grammar_notes": []
         },
         {
-          "text": "No es buena hora para hablar.",
-          "en": "It's not a good time to talk.",
+          "text": "No es buena hora para comer.",
+          "en": "It's not a good time to eat.",
           "grammar_notes": [],
-          "review": "'No es buena hora para hablar' sounds slightly off for 'not a good time to talk': 'hora' suggests a time of day (as in 'no es buena hora para llamar'), and natives would say 'no es buen momento'. Consider another sentence."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
           "text": "Marta es muy buena en su trabajo.",
