@@ -25,10 +25,10 @@
           "grammar_notes": []
         },
         {
-          "text": "¿Son estos tus amigos?",
-          "en": "Are these your friends?",
+          "text": "¿Son estos niños tus amigos?",
+          "en": "Are these children your friends?",
           "grammar_notes": [],
-          "review": "In '¿Son estos tus amigos?' estos stands alone as a pronoun, not before a noun, so the sentence belongs under the PRON meaning rather than the determiner meaning."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
           "text": "Estos días hace buen tiempo.",
