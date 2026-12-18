@@ -75,16 +75,16 @@
           "grammar_notes": []
         },
         {
-          "text": "¿Podría hablar con usted?",
-          "en": "Could I speak with you (formal)?",
+          "text": "¿Podría usted hacer eso por mí?",
+          "en": "Could you (formal) do that for me?",
           "grammar_notes": [],
-          "review": "'¿Podría hablar con usted?' is a first-person request ('Could I…'), not a 'could you…? (usted)' request, so it doesn't show this meaning and doesn't match the morph '3rd person singular'; use something like '¿Podría hablar más despacio?' or move it to meaning 0."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
-          "text": "¿Podría hablar con Elena, por favor?",
-          "en": "Could I speak to Elena, please?",
+          "text": "¿Podría usted hablar con Elena, por favor?",
+          "en": "Could you (formal) speak to Elena, please?",
           "grammar_notes": [],
-          "review": "'¿Podría hablar con Elena, por favor?' means 'Could I speak to Elena?' (1st person), not 'could you (usted)…?', so it doesn't show the listed meaning or its 3rd-person morph; move it or replace it with a usted request."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         }
       ]
     }

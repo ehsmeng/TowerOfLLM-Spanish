@@ -68,10 +68,10 @@
           ]
         },
         {
-          "text": "De niño, fue a una escuela en Londres.",
-          "en": "As a child, he went to a school in London.",
+          "text": "De niño, Juan tenía muchos amigos en Londres.",
+          "en": "As a child, Juan had a lot of friends in London.",
           "grammar_notes": [],
-          "review": "With 'de niño' a habitual imperfect is far more natural, and the concept note says the verb is usually tenía/estaba; suggest 'De niño, iba a una escuela en Londres.'"
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
           "text": "De niño, estaba siempre en casa.",
