@@ -45,10 +45,10 @@
           "grammar_notes": []
         },
         {
-          "text": "Ella me dio su nombre.",
-          "en": "She gave me her name.",
+          "text": "Ana me dio su nombre.",
+          "en": "Ana gave me her name.",
           "grammar_notes": [],
-          "review": "The subject pronoun 'Ella' sounds redundant here, since nothing is being contrasted; 'Me dio su nombre.' is more natural (keep 'She' in the English)."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
           "text": "Nos dio mucho trabajo.",

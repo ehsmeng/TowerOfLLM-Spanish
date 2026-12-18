@@ -80,10 +80,10 @@
           ]
         },
         {
-          "text": "De pronto, ella dijo que no.",
-          "en": "Suddenly, she said no.",
+          "text": "De pronto, Ana dijo que no.",
+          "en": "Suddenly, Ana said no.",
           "grammar_notes": [],
-          "review": "The subject pronoun 'ella' sounds redundant in this short narrative line; 'De pronto, dijo que no.' is more natural."
+          "notes": "repaired by claude-opus-5-5 (tools/repair.py, 2026-12-18)"
         },
         {
           "text": "De pronto, el perro estaba en la puerta.",
