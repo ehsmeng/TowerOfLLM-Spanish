@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 75,
+ "audio": "00075 usted.mp3",
+ "audio_sha256": "e88e82572827158ee1df1ef7a107aca753ae706029c708982b70affd5ada8e53",
+ "duration": 38.423,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.898},
+  {"kind": "target", "sentence": 0, "start": 2.478, "end": 3.388},
+  {"kind": "en", "sentence": 0, "start": 3.967, "end": 4.583},
+  {"kind": "target", "sentence": 1, "start": 5.756, "end": 6.38},
+  {"kind": "en", "sentence": 1, "start": 7.006, "end": 7.509},
+  {"kind": "target", "sentence": 2, "start": 8.606, "end": 9.637},
+  {"kind": "en", "sentence": 2, "start": 10.236, "end": 11.038},
+  {"kind": "target", "sentence": 3, "start": 12.141, "end": 13.021},
+  {"kind": "en", "sentence": 3, "start": 13.657, "end": 14.289},
+  {"kind": "target", "sentence": 4, "start": 15.368, "end": 16.43},
+  {"kind": "en", "sentence": 4, "start": 17.056, "end": 17.781},
+  {"kind": "target", "sentence": 5, "start": 18.919, "end": 19.99},
+  {"kind": "en", "sentence": 5, "start": 20.561, "end": 21.278},
+  {"kind": "target", "sentence": 6, "start": 22.301, "end": 23.644},
+  {"kind": "en", "sentence": 6, "start": 24.385, "end": 25.081},
+  {"kind": "target", "sentence": 7, "start": 26.182, "end": 27.808},
+  {"kind": "en", "sentence": 7, "start": 28.476, "end": 29.766},
+  {"kind": "target", "sentence": 8, "start": 30.769, "end": 32.111},
+  {"kind": "en", "sentence": 8, "start": 32.803, "end": 33.613},
+  {"kind": "target", "sentence": 9, "start": 34.635, "end": 35.924},
+  {"kind": "en", "sentence": 9, "start": 36.672, "end": 37.352}
+ ]
+}

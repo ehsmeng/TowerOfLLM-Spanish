@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 58,
+ "audio": "00058 estás.mp3",
+ "audio_sha256": "80cb3b5cfb31ca9495674395ce7ed8c23ec4371330908c7b882bbacb65d6c247",
+ "duration": 39.157,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.828},
+  {"kind": "target", "sentence": 0, "start": 2.381, "end": 3.17},
+  {"kind": "en", "sentence": 0, "start": 3.809, "end": 4.444},
+  {"kind": "target", "sentence": 1, "start": 5.481, "end": 6.438},
+  {"kind": "en", "sentence": 1, "start": 7.04, "end": 7.618},
+  {"kind": "target", "sentence": 2, "start": 8.715, "end": 9.689},
+  {"kind": "en", "sentence": 2, "start": 10.292, "end": 11.086},
+  {"kind": "target", "sentence": 3, "start": 12.097, "end": 13.036},
+  {"kind": "en", "sentence": 3, "start": 13.596, "end": 14.501},
+  {"kind": "target", "sentence": 4, "start": 15.728, "end": 16.622},
+  {"kind": "en", "sentence": 4, "start": 17.209, "end": 17.933},
+  {"kind": "target", "sentence": 5, "start": 19.017, "end": 20.054},
+  {"kind": "en", "sentence": 5, "start": 20.726, "end": 21.525},
+  {"kind": "target", "sentence": 6, "start": 22.71, "end": 23.783},
+  {"kind": "en", "sentence": 6, "start": 24.385, "end": 25.105},
+  {"kind": "target", "sentence": 7, "start": 26.119, "end": 28.697},
+  {"kind": "en", "sentence": 7, "start": 29.321, "end": 31.089},
+  {"kind": "target", "sentence": 8, "start": 32.183, "end": 33.177},
+  {"kind": "en", "sentence": 8, "start": 33.815, "end": 34.688},
+  {"kind": "target", "sentence": 9, "start": 35.827, "end": 36.752},
+  {"kind": "en", "sentence": 9, "start": 37.438, "end": 38.224}
+ ]
+}

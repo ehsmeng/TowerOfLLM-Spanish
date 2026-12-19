@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 68,
+ "audio": "00068 libro.mp3",
+ "audio_sha256": "dc98422d7f3044251110bf18a78d1a4e0a5052e82c79cf4c069d1ee8e4c1c557",
+ "duration": 41.671,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.579},
+  {"kind": "target", "sentence": 0, "start": 2.143, "end": 2.895},
+  {"kind": "en", "sentence": 0, "start": 3.53, "end": 4.049},
+  {"kind": "target", "sentence": 1, "start": 5.134, "end": 6.099},
+  {"kind": "en", "sentence": 1, "start": 6.842, "end": 7.481},
+  {"kind": "target", "sentence": 2, "start": 8.531, "end": 9.73},
+  {"kind": "en", "sentence": 2, "start": 10.416, "end": 11.109},
+  {"kind": "target", "sentence": 3, "start": 12.212, "end": 13.504},
+  {"kind": "en", "sentence": 3, "start": 14.193, "end": 15.186},
+  {"kind": "target", "sentence": 4, "start": 16.139, "end": 17.555},
+  {"kind": "en", "sentence": 4, "start": 18.234, "end": 19.538},
+  {"kind": "target", "sentence": 5, "start": 20.585, "end": 21.777},
+  {"kind": "en", "sentence": 5, "start": 22.397, "end": 23.263},
+  {"kind": "target", "sentence": 6, "start": 24.379, "end": 26.522},
+  {"kind": "en", "sentence": 6, "start": 27.107, "end": 28.545},
+  {"kind": "target", "sentence": 7, "start": 29.791, "end": 31.299},
+  {"kind": "en", "sentence": 7, "start": 31.966, "end": 33.165},
+  {"kind": "target", "sentence": 8, "start": 34.288, "end": 35.488},
+  {"kind": "en", "sentence": 8, "start": 36.128, "end": 37.297},
+  {"kind": "target", "sentence": 9, "start": 38.394, "end": 39.142},
+  {"kind": "en", "sentence": 9, "start": 39.858, "end": 40.564}
+ ]
+}

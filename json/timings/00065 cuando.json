@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 65,
+ "audio": "00065 cuando.mp3",
+ "audio_sha256": "b0bc681f62909f4db6c6737e0154a05f4915db4ce3669a27276006ca5036a5b4",
+ "duration": 34.917,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.471},
+  {"kind": "target", "sentence": 0, "start": 2.183, "end": 4.445},
+  {"kind": "en", "sentence": 0, "start": 5.067, "end": 6.669},
+  {"kind": "target", "sentence": 1, "start": 7.688, "end": 9.973},
+  {"kind": "en", "sentence": 1, "start": 10.523, "end": 12.011},
+  {"kind": "target", "sentence": 2, "start": 12.993, "end": 15.14},
+  {"kind": "en", "sentence": 2, "start": 15.887, "end": 17.743},
+  {"kind": "target", "sentence": 3, "start": 18.827, "end": 20.81},
+  {"kind": "en", "sentence": 3, "start": 21.587, "end": 23.233},
+  {"kind": "target", "sentence": 4, "start": 24.302, "end": 27.195},
+  {"kind": "en", "sentence": 4, "start": 27.784, "end": 30.231},
+  {"kind": "target", "sentence": 5, "start": 31.195, "end": 32.153},
+  {"kind": "en", "sentence": 5, "start": 32.782, "end": 33.909}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 62,
+ "audio": "00062 ha.mp3",
+ "audio_sha256": "e86bfdf44f7cc0e7fa1766bfe48e2fa7d7c87e1aa7c600815b013ef56b4cfd5b",
+ "duration": 6.062,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.31},
+  {"kind": "target", "sentence": 0, "start": 1.903, "end": 3.135},
+  {"kind": "en", "sentence": 0, "start": 3.873, "end": 5.074}
+ ]
+}

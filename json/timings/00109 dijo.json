@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 109,
+ "audio": "00109 dijo.mp3",
+ "audio_sha256": "d25e5fa2245e8b1e4b34a24422f41513e3d377561777f0fd51a1fc1c7cc65b67",
+ "duration": 39.955,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.512},
+  {"kind": "target", "sentence": 0, "start": 2.152, "end": 2.79},
+  {"kind": "en", "sentence": 0, "start": 3.423, "end": 4.411},
+  {"kind": "target", "sentence": 1, "start": 5.506, "end": 6.413},
+  {"kind": "en", "sentence": 1, "start": 7.084, "end": 8.168},
+  {"kind": "target", "sentence": 2, "start": 9.321, "end": 10.272},
+  {"kind": "en", "sentence": 2, "start": 11.005, "end": 11.739},
+  {"kind": "target", "sentence": 3, "start": 12.758, "end": 13.51},
+  {"kind": "en", "sentence": 3, "start": 14.142, "end": 14.61},
+  {"kind": "target", "sentence": 4, "start": 15.796, "end": 16.854},
+  {"kind": "en", "sentence": 4, "start": 17.389, "end": 18.406},
+  {"kind": "target", "sentence": 5, "start": 19.489, "end": 20.206},
+  {"kind": "en", "sentence": 5, "start": 20.82, "end": 21.724},
+  {"kind": "target", "sentence": 6, "start": 22.859, "end": 24.176},
+  {"kind": "en", "sentence": 6, "start": 24.946, "end": 25.845},
+  {"kind": "target", "sentence": 7, "start": 26.987, "end": 28.349},
+  {"kind": "en", "sentence": 7, "start": 29.063, "end": 30.099},
+  {"kind": "target", "sentence": 8, "start": 31.211, "end": 32.92},
+  {"kind": "en", "sentence": 8, "start": 33.645, "end": 35.159},
+  {"kind": "target", "sentence": 9, "start": 36.184, "end": 37.159},
+  {"kind": "en", "sentence": 9, "start": 37.965, "end": 38.868}
+ ]
+}
