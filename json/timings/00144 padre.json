@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 144,
+ "audio": "00144 padre.mp3",
+ "audio_sha256": "4515faa3f1b0c7ee5960cca9da783567b2b0a3ba4e96266c5c16ba2930e272a7",
+ "duration": 46.348,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.578},
+  {"kind": "target", "sentence": 0, "start": 2.182, "end": 3.198},
+  {"kind": "en", "sentence": 0, "start": 3.85, "end": 4.624},
+  {"kind": "target", "sentence": 1, "start": 5.72, "end": 7.262},
+  {"kind": "en", "sentence": 1, "start": 7.913, "end": 9.059},
+  {"kind": "target", "sentence": 2, "start": 10.2, "end": 11.295},
+  {"kind": "en", "sentence": 2, "start": 11.908, "end": 12.657},
+  {"kind": "target", "sentence": 3, "start": 13.694, "end": 15.101},
+  {"kind": "en", "sentence": 3, "start": 15.818, "end": 17.108},
+  {"kind": "target", "sentence": 4, "start": 18.143, "end": 20.786},
+  {"kind": "en", "sentence": 4, "start": 21.417, "end": 23.646},
+  {"kind": "target", "sentence": 5, "start": 24.778, "end": 25.984},
+  {"kind": "en", "sentence": 5, "start": 26.636, "end": 28.367},
+  {"kind": "target", "sentence": 6, "start": 29.449, "end": 31.067},
+  {"kind": "en", "sentence": 6, "start": 31.713, "end": 32.891},
+  {"kind": "target", "sentence": 7, "start": 33.98, "end": 35.033},
+  {"kind": "en", "sentence": 7, "start": 35.642, "end": 36.707},
+  {"kind": "target", "sentence": 8, "start": 37.737, "end": 39.348},
+  {"kind": "en", "sentence": 8, "start": 39.975, "end": 41.445},
+  {"kind": "target", "sentence": 9, "start": 42.429, "end": 43.758},
+  {"kind": "en", "sentence": 9, "start": 44.447, "end": 45.272}
+ ]
+}

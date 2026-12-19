@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 118,
+ "audio": "00118 dinero.mp3",
+ "audio_sha256": "5c54b29648377ed29db9b5691e4c646107f7f42e7adf9fb1656e95e9090b6503",
+ "duration": 40.929,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.523},
+  {"kind": "target", "sentence": 0, "start": 2.289, "end": 3.347},
+  {"kind": "en", "sentence": 0, "start": 3.995, "end": 4.746},
+  {"kind": "target", "sentence": 1, "start": 5.878, "end": 6.764},
+  {"kind": "en", "sentence": 1, "start": 7.338, "end": 8.245},
+  {"kind": "target", "sentence": 2, "start": 9.292, "end": 10.628},
+  {"kind": "en", "sentence": 2, "start": 11.314, "end": 12.221},
+  {"kind": "target", "sentence": 3, "start": 13.263, "end": 14.316},
+  {"kind": "en", "sentence": 3, "start": 15.062, "end": 15.907},
+  {"kind": "target", "sentence": 4, "start": 17.08, "end": 18.19},
+  {"kind": "en", "sentence": 4, "start": 18.805, "end": 19.558},
+  {"kind": "target", "sentence": 5, "start": 20.696, "end": 21.833},
+  {"kind": "en", "sentence": 5, "start": 22.533, "end": 23.45},
+  {"kind": "target", "sentence": 6, "start": 24.619, "end": 26.139},
+  {"kind": "en", "sentence": 6, "start": 26.788, "end": 27.594},
+  {"kind": "target", "sentence": 7, "start": 28.784, "end": 30.483},
+  {"kind": "en", "sentence": 7, "start": 31.176, "end": 32.31},
+  {"kind": "target", "sentence": 8, "start": 33.479, "end": 34.458},
+  {"kind": "en", "sentence": 8, "start": 35.023, "end": 35.801},
+  {"kind": "target", "sentence": 9, "start": 36.935, "end": 38.199},
+  {"kind": "en", "sentence": 9, "start": 38.83, "end": 39.951}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 121,
+ "audio": "00121 mis.mp3",
+ "audio_sha256": "5d54c75d71c5e66215b8a937f46323a9fea7841e8ec08a01629aa9088e57e49b",
+ "duration": 20.694,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.487},
+  {"kind": "target", "sentence": 0, "start": 2.219, "end": 3.745},
+  {"kind": "en", "sentence": 0, "start": 4.331, "end": 5.497},
+  {"kind": "target", "sentence": 1, "start": 6.438, "end": 7.424},
+  {"kind": "en", "sentence": 1, "start": 7.973, "end": 8.971},
+  {"kind": "target", "sentence": 2, "start": 9.983, "end": 11.755},
+  {"kind": "en", "sentence": 2, "start": 12.455, "end": 13.896},
+  {"kind": "target", "sentence": 3, "start": 15.07, "end": 17.348},
+  {"kind": "en", "sentence": 3, "start": 18.073, "end": 19.705}
+ ]
+}

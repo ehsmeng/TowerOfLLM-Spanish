@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 160,
+ "audio": "00160 cosas.mp3",
+ "audio_sha256": "169a5fe6781aff2789bfba9f715bd9aea5d9080fb1518583b2e71e0ab0b8ffd5",
+ "duration": 46.036,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.617},
+  {"kind": "target", "sentence": 0, "start": 2.377, "end": 3.767},
+  {"kind": "en", "sentence": 0, "start": 4.326, "end": 5.116},
+  {"kind": "target", "sentence": 1, "start": 6.234, "end": 7.705},
+  {"kind": "en", "sentence": 1, "start": 8.426, "end": 9.772},
+  {"kind": "target", "sentence": 2, "start": 10.779, "end": 11.971},
+  {"kind": "en", "sentence": 2, "start": 12.625, "end": 13.285},
+  {"kind": "target", "sentence": 3, "start": 14.376, "end": 15.84},
+  {"kind": "en", "sentence": 3, "start": 16.379, "end": 17.456},
+  {"kind": "target", "sentence": 4, "start": 18.559, "end": 20.22},
+  {"kind": "en", "sentence": 4, "start": 20.933, "end": 22.535},
+  {"kind": "target", "sentence": 5, "start": 23.515, "end": 24.91},
+  {"kind": "en", "sentence": 5, "start": 25.459, "end": 26.555},
+  {"kind": "target", "sentence": 6, "start": 27.724, "end": 29.49},
+  {"kind": "en", "sentence": 6, "start": 30.17, "end": 30.953},
+  {"kind": "target", "sentence": 7, "start": 32.041, "end": 33.383},
+  {"kind": "en", "sentence": 7, "start": 34.086, "end": 35.073},
+  {"kind": "target", "sentence": 8, "start": 36.305, "end": 38.146},
+  {"kind": "en", "sentence": 8, "start": 38.915, "end": 40.355},
+  {"kind": "target", "sentence": 9, "start": 41.355, "end": 43.0},
+  {"kind": "en", "sentence": 9, "start": 43.663, "end": 45.082}
+ ]
+}

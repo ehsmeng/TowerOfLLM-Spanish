@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 117,
+ "audio": "00117 nadie.mp3",
+ "audio_sha256": "33b361233231fb5e73b778fa7873335070f0cdadec8e9f6dd3d4980d010ca38d",
+ "duration": 38.57,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.656},
+  {"kind": "target", "sentence": 0, "start": 2.227, "end": 3.017},
+  {"kind": "en", "sentence": 0, "start": 3.69, "end": 4.466},
+  {"kind": "target", "sentence": 1, "start": 5.606, "end": 6.925},
+  {"kind": "en", "sentence": 1, "start": 7.612, "end": 8.546},
+  {"kind": "target", "sentence": 2, "start": 9.626, "end": 10.815},
+  {"kind": "en", "sentence": 2, "start": 11.501, "end": 12.463},
+  {"kind": "target", "sentence": 3, "start": 13.509, "end": 14.527},
+  {"kind": "en", "sentence": 3, "start": 15.154, "end": 16.237},
+  {"kind": "target", "sentence": 4, "start": 17.3, "end": 18.675},
+  {"kind": "en", "sentence": 4, "start": 19.37, "end": 20.021},
+  {"kind": "target", "sentence": 5, "start": 21.24, "end": 22.231},
+  {"kind": "en", "sentence": 5, "start": 22.969, "end": 23.946},
+  {"kind": "target", "sentence": 6, "start": 25.055, "end": 25.62},
+  {"kind": "en", "sentence": 6, "start": 26.362, "end": 26.891},
+  {"kind": "target", "sentence": 7, "start": 27.931, "end": 29.168},
+  {"kind": "en", "sentence": 7, "start": 29.833, "end": 30.687},
+  {"kind": "target", "sentence": 8, "start": 31.827, "end": 32.9},
+  {"kind": "en", "sentence": 8, "start": 33.551, "end": 34.496},
+  {"kind": "target", "sentence": 9, "start": 35.618, "end": 36.415},
+  {"kind": "en", "sentence": 9, "start": 37.078, "end": 37.608}
+ ]
+}

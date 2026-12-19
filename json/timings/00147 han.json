@@ -1,0 +1,16 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 147,
+ "audio": "00147 han.mp3",
+ "audio_sha256": "28df1c7b0fb6d847df0ac385b43c6927eb92644d2efe5c6531006986701f1ec0",
+ "duration": 11.762,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.53},
+  {"kind": "target", "sentence": 0, "start": 2.118, "end": 4.352},
+  {"kind": "en", "sentence": 0, "start": 4.992, "end": 6.67},
+  {"kind": "target", "sentence": 1, "start": 7.744, "end": 9.246},
+  {"kind": "en", "sentence": 1, "start": 9.841, "end": 10.731}
+ ]
+}

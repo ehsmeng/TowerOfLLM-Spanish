@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 116,
+ "audio": "00116 coche.mp3",
+ "audio_sha256": "3046ddd457d91396190af08c20c66959c3a9fac3602c891bfd5902bb8ddc0486",
+ "duration": 39.039,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.683},
+  {"kind": "target", "sentence": 0, "start": 2.21, "end": 3.338},
+  {"kind": "en", "sentence": 0, "start": 3.881, "end": 4.586},
+  {"kind": "target", "sentence": 1, "start": 5.617, "end": 6.458},
+  {"kind": "en", "sentence": 1, "start": 7.142, "end": 8.059},
+  {"kind": "target", "sentence": 2, "start": 9.076, "end": 10.133},
+  {"kind": "en", "sentence": 2, "start": 10.671, "end": 11.477},
+  {"kind": "target", "sentence": 3, "start": 12.617, "end": 13.768},
+  {"kind": "en", "sentence": 3, "start": 14.449, "end": 15.152},
+  {"kind": "target", "sentence": 4, "start": 16.267, "end": 17.597},
+  {"kind": "en", "sentence": 4, "start": 18.299, "end": 19.108},
+  {"kind": "target", "sentence": 5, "start": 20.224, "end": 21.193},
+  {"kind": "en", "sentence": 5, "start": 21.883, "end": 22.698},
+  {"kind": "target", "sentence": 6, "start": 23.761, "end": 25.064},
+  {"kind": "en", "sentence": 6, "start": 25.605, "end": 26.777},
+  {"kind": "target", "sentence": 7, "start": 27.701, "end": 29.001},
+  {"kind": "en", "sentence": 7, "start": 29.655, "end": 30.754},
+  {"kind": "target", "sentence": 8, "start": 31.825, "end": 33.111},
+  {"kind": "en", "sentence": 8, "start": 33.633, "end": 34.358},
+  {"kind": "target", "sentence": 9, "start": 35.506, "end": 36.624},
+  {"kind": "en", "sentence": 9, "start": 37.318, "end": 38.024}
+ ]
+}

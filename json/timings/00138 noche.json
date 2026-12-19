@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 138,
+ "audio": "00138 noche.mp3",
+ "audio_sha256": "675a37ae8a7567edd6d372df7f5b966c3caff322c007af53c4ec4e546299c200",
+ "duration": 42.867,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.554},
+  {"kind": "target", "sentence": 0, "start": 2.217, "end": 3.832},
+  {"kind": "en", "sentence": 0, "start": 4.469, "end": 5.28},
+  {"kind": "target", "sentence": 1, "start": 6.312, "end": 7.214},
+  {"kind": "en", "sentence": 1, "start": 7.825, "end": 8.589},
+  {"kind": "target", "sentence": 2, "start": 9.637, "end": 10.602},
+  {"kind": "en", "sentence": 2, "start": 11.149, "end": 12.206},
+  {"kind": "target", "sentence": 3, "start": 13.212, "end": 14.485},
+  {"kind": "en", "sentence": 3, "start": 15.099, "end": 15.921},
+  {"kind": "target", "sentence": 4, "start": 17.002, "end": 18.749},
+  {"kind": "en", "sentence": 4, "start": 19.381, "end": 20.778},
+  {"kind": "target", "sentence": 5, "start": 21.876, "end": 23.767},
+  {"kind": "en", "sentence": 5, "start": 24.367, "end": 25.347},
+  {"kind": "target", "sentence": 6, "start": 26.509, "end": 27.476},
+  {"kind": "en", "sentence": 6, "start": 28.097, "end": 28.556},
+  {"kind": "target", "sentence": 7, "start": 29.589, "end": 31.28},
+  {"kind": "en", "sentence": 7, "start": 31.855, "end": 32.778},
+  {"kind": "target", "sentence": 8, "start": 33.757, "end": 35.397},
+  {"kind": "en", "sentence": 8, "start": 36.039, "end": 37.118},
+  {"kind": "target", "sentence": 9, "start": 38.205, "end": 39.85},
+  {"kind": "en", "sentence": 9, "start": 40.567, "end": 41.816}
+ ]
+}

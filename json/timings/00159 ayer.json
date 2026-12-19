@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 159,
+ "audio": "00159 ayer.mp3",
+ "audio_sha256": "94dea167590e909a9a2c38a9507d7a960efbd2fbb931612dfc0b54cc44e5d332",
+ "duration": 47.276,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.483},
+  {"kind": "target", "sentence": 0, "start": 2.168, "end": 4.62},
+  {"kind": "en", "sentence": 0, "start": 5.322, "end": 7.802},
+  {"kind": "target", "sentence": 1, "start": 8.915, "end": 9.95},
+  {"kind": "en", "sentence": 1, "start": 10.626, "end": 12.101},
+  {"kind": "target", "sentence": 2, "start": 13.138, "end": 14.31},
+  {"kind": "en", "sentence": 2, "start": 14.96, "end": 16.724},
+  {"kind": "target", "sentence": 3, "start": 17.645, "end": 18.445},
+  {"kind": "en", "sentence": 3, "start": 19.304, "end": 20.339},
+  {"kind": "target", "sentence": 4, "start": 21.271, "end": 22.629},
+  {"kind": "en", "sentence": 4, "start": 23.314, "end": 24.671},
+  {"kind": "target", "sentence": 5, "start": 25.76, "end": 27.024},
+  {"kind": "en", "sentence": 5, "start": 27.697, "end": 29.044},
+  {"kind": "target", "sentence": 6, "start": 30.126, "end": 30.978},
+  {"kind": "en", "sentence": 6, "start": 31.695, "end": 32.513},
+  {"kind": "target", "sentence": 7, "start": 33.597, "end": 35.121},
+  {"kind": "en", "sentence": 7, "start": 35.891, "end": 37.101},
+  {"kind": "target", "sentence": 8, "start": 38.109, "end": 39.694},
+  {"kind": "en", "sentence": 8, "start": 40.302, "end": 41.801},
+  {"kind": "target", "sentence": 9, "start": 42.899, "end": 44.193},
+  {"kind": "en", "sentence": 9, "start": 44.994, "end": 46.28}
+ ]
+}
