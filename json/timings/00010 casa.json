@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 10,
+ "audio": "00010 casa.mp3",
+ "audio_sha256": "78418d05427f76655e6bfa99f3dbc762b383719d30b3ea5e6c28d0ae6dff7b6a",
+ "duration": 39.405,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.496},
+  {"kind": "target", "sentence": 0, "start": 2.113, "end": 3.154},
+  {"kind": "en", "sentence": 0, "start": 3.732, "end": 4.376},
+  {"kind": "target", "sentence": 1, "start": 5.389, "end": 6.29},
+  {"kind": "en", "sentence": 1, "start": 6.881, "end": 7.637},
+  {"kind": "target", "sentence": 2, "start": 8.677, "end": 9.862},
+  {"kind": "en", "sentence": 2, "start": 10.547, "end": 11.37},
+  {"kind": "target", "sentence": 3, "start": 12.444, "end": 13.799},
+  {"kind": "en", "sentence": 3, "start": 14.501, "end": 15.552},
+  {"kind": "target", "sentence": 4, "start": 16.707, "end": 18.992},
+  {"kind": "en", "sentence": 4, "start": 19.631, "end": 21.094},
+  {"kind": "target", "sentence": 5, "start": 22.085, "end": 23.37},
+  {"kind": "en", "sentence": 5, "start": 24.062, "end": 25.229},
+  {"kind": "target", "sentence": 6, "start": 26.196, "end": 28.144},
+  {"kind": "en", "sentence": 6, "start": 28.755, "end": 29.86},
+  {"kind": "target", "sentence": 7, "start": 31.096, "end": 32.358},
+  {"kind": "en", "sentence": 7, "start": 33.016, "end": 33.853},
+  {"kind": "target", "sentence": 8, "start": 34.929, "end": 36.603},
+  {"kind": "en", "sentence": 8, "start": 37.3, "end": 38.414}
+ ]
+}

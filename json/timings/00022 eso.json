@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 22,
+ "audio": "00022 eso.mp3",
+ "audio_sha256": "9bbcd1513ed4b51ac2c597806eee12bbf823491f91a3f558ca885c9d38089142",
+ "duration": 32.754,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.483},
+  {"kind": "target", "sentence": 0, "start": 2.15, "end": 3.06},
+  {"kind": "en", "sentence": 0, "start": 3.665, "end": 4.131},
+  {"kind": "target", "sentence": 1, "start": 5.263, "end": 6.585},
+  {"kind": "en", "sentence": 1, "start": 7.245, "end": 8.435},
+  {"kind": "target", "sentence": 2, "start": 9.366, "end": 10.099},
+  {"kind": "en", "sentence": 2, "start": 10.807, "end": 11.204},
+  {"kind": "target", "sentence": 3, "start": 12.372, "end": 13.466},
+  {"kind": "en", "sentence": 3, "start": 14.152, "end": 14.867},
+  {"kind": "target", "sentence": 4, "start": 15.813, "end": 16.941},
+  {"kind": "en", "sentence": 4, "start": 17.649, "end": 18.443},
+  {"kind": "target", "sentence": 5, "start": 19.557, "end": 21.862},
+  {"kind": "en", "sentence": 5, "start": 22.53, "end": 23.766},
+  {"kind": "target", "sentence": 6, "start": 24.887, "end": 26.176},
+  {"kind": "en", "sentence": 6, "start": 26.852, "end": 27.867},
+  {"kind": "target", "sentence": 7, "start": 28.901, "end": 30.035},
+  {"kind": "en", "sentence": 7, "start": 30.696, "end": 31.643}
+ ]
+}

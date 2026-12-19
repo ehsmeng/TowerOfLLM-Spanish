@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 5,
+ "audio": "00005 ella.mp3",
+ "audio_sha256": "38c884c234a7aa0bf912b2eb01a5db4d0a112a2fb0fca2609f128f4e9011b8f0",
+ "duration": 20.264,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.523},
+  {"kind": "target", "sentence": 0, "start": 2.096, "end": 3.729},
+  {"kind": "en", "sentence": 0, "start": 4.407, "end": 6.072},
+  {"kind": "target", "sentence": 1, "start": 7.184, "end": 7.906},
+  {"kind": "en", "sentence": 1, "start": 8.6, "end": 9.152},
+  {"kind": "target", "sentence": 2, "start": 10.273, "end": 11.115},
+  {"kind": "en", "sentence": 2, "start": 11.684, "end": 12.405},
+  {"kind": "target", "sentence": 3, "start": 13.532, "end": 14.389},
+  {"kind": "en", "sentence": 3, "start": 15.034, "end": 15.722},
+  {"kind": "target", "sentence": 4, "start": 16.867, "end": 17.875},
+  {"kind": "en", "sentence": 4, "start": 18.572, "end": 19.172}
+ ]
+}

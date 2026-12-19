@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 33,
+ "audio": "00033 día.mp3",
+ "audio_sha256": "9e7e0c870ceed27bbbb2ad9390f356b7b647270e4d915302aca600c525f3279f",
+ "duration": 23.453,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.517},
+  {"kind": "target", "sentence": 0, "start": 2.059, "end": 3.26},
+  {"kind": "en", "sentence": 0, "start": 3.889, "end": 4.712},
+  {"kind": "target", "sentence": 1, "start": 5.846, "end": 6.476},
+  {"kind": "en", "sentence": 1, "start": 7.095, "end": 7.877},
+  {"kind": "target", "sentence": 2, "start": 8.877, "end": 9.755},
+  {"kind": "en", "sentence": 2, "start": 10.444, "end": 11.261},
+  {"kind": "target", "sentence": 3, "start": 12.443, "end": 13.483},
+  {"kind": "en", "sentence": 3, "start": 14.021, "end": 15.003},
+  {"kind": "target", "sentence": 4, "start": 16.082, "end": 17.042},
+  {"kind": "en", "sentence": 4, "start": 17.707, "end": 18.4},
+  {"kind": "target", "sentence": 5, "start": 19.493, "end": 20.662},
+  {"kind": "en", "sentence": 5, "start": 21.331, "end": 22.453}
+ ]
+}

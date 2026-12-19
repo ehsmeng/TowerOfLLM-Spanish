@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 2,
+ "audio": "00002 está.mp3",
+ "audio_sha256": "ddd7883dfe38f876a64145a938006de874e1ca45a0929f93641a1818db9b3001",
+ "duration": 19.724,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.808},
+  {"kind": "target", "sentence": 0, "start": 2.395, "end": 3.341},
+  {"kind": "en", "sentence": 0, "start": 3.93, "end": 4.778},
+  {"kind": "target", "sentence": 1, "start": 5.924, "end": 6.755},
+  {"kind": "en", "sentence": 1, "start": 7.409, "end": 8.641},
+  {"kind": "target", "sentence": 2, "start": 9.62, "end": 10.325},
+  {"kind": "en", "sentence": 2, "start": 11.045, "end": 11.922},
+  {"kind": "target", "sentence": 3, "start": 12.852, "end": 13.912},
+  {"kind": "en", "sentence": 3, "start": 14.526, "end": 15.302},
+  {"kind": "target", "sentence": 4, "start": 16.409, "end": 17.592},
+  {"kind": "en", "sentence": 4, "start": 18.12, "end": 18.755}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 18,
+ "audio": "00018 el.mp3",
+ "audio_sha256": "6756ec3a0c4254194aba9e188b945f23a92ea951845671c29f1042170fa3e46f",
+ "duration": 5.75,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.588},
+  {"kind": "target", "sentence": 0, "start": 2.134, "end": 3.333},
+  {"kind": "en", "sentence": 0, "start": 4.018, "end": 4.711}
+ ]
+}

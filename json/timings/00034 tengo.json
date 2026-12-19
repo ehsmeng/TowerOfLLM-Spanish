@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 34,
+ "audio": "00034 tengo.mp3",
+ "audio_sha256": "a44a9d2e73e06bf32896380eaf02b0c8a7c5b1ce1e3333c0f61e59403f342313",
+ "duration": 36.794,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.632},
+  {"kind": "target", "sentence": 0, "start": 2.21, "end": 3.643},
+  {"kind": "en", "sentence": 0, "start": 4.292, "end": 5.39},
+  {"kind": "target", "sentence": 1, "start": 6.465, "end": 7.55},
+  {"kind": "en", "sentence": 1, "start": 8.188, "end": 8.919},
+  {"kind": "target", "sentence": 2, "start": 10.035, "end": 10.971},
+  {"kind": "en", "sentence": 2, "start": 11.635, "end": 12.535},
+  {"kind": "target", "sentence": 3, "start": 13.54, "end": 14.879},
+  {"kind": "en", "sentence": 3, "start": 15.533, "end": 16.539},
+  {"kind": "target", "sentence": 4, "start": 17.633, "end": 18.942},
+  {"kind": "en", "sentence": 4, "start": 19.597, "end": 21.041},
+  {"kind": "target", "sentence": 5, "start": 22.223, "end": 24.044},
+  {"kind": "en", "sentence": 5, "start": 24.732, "end": 26.027},
+  {"kind": "target", "sentence": 6, "start": 27.171, "end": 29.266},
+  {"kind": "en", "sentence": 6, "start": 29.833, "end": 31.771},
+  {"kind": "target", "sentence": 7, "start": 32.945, "end": 34.131},
+  {"kind": "en", "sentence": 7, "start": 34.846, "end": 35.743}
+ ]
+}

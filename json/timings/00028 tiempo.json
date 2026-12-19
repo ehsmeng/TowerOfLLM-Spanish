@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 28,
+ "audio": "00028 tiempo.mp3",
+ "audio_sha256": "2fef4831976879a09c99458c086b5c01a9995d0ac4906920192ffc1ba88db35c",
+ "duration": 17.858,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.671},
+  {"kind": "target", "sentence": 0, "start": 2.255, "end": 3.339},
+  {"kind": "en", "sentence": 0, "start": 3.978, "end": 4.709},
+  {"kind": "target", "sentence": 1, "start": 5.845, "end": 6.564},
+  {"kind": "en", "sentence": 1, "start": 7.212, "end": 7.905},
+  {"kind": "target", "sentence": 2, "start": 8.94, "end": 10.168},
+  {"kind": "en", "sentence": 2, "start": 10.727, "end": 12.034},
+  {"kind": "target", "sentence": 3, "start": 13.002, "end": 14.781},
+  {"kind": "en", "sentence": 3, "start": 15.479, "end": 16.871}
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 8,
+ "audio": "00008 estoy.mp3",
+ "audio_sha256": "92a13557025da2f6cfafcae51b128b92a71d4c60bcf3fdbd65cba4a9bb7b8ce9",
+ "duration": 21.085,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.606},
+  {"kind": "target", "sentence": 0, "start": 2.138, "end": 2.841},
+  {"kind": "en", "sentence": 0, "start": 3.512, "end": 3.987},
+  {"kind": "target", "sentence": 1, "start": 5.075, "end": 5.829},
+  {"kind": "en", "sentence": 1, "start": 6.491, "end": 7.24},
+  {"kind": "target", "sentence": 2, "start": 8.189, "end": 9.435},
+  {"kind": "en", "sentence": 2, "start": 10.063, "end": 10.995},
+  {"kind": "target", "sentence": 3, "start": 12.103, "end": 13.755},
+  {"kind": "en", "sentence": 3, "start": 14.295, "end": 15.29},
+  {"kind": "target", "sentence": 4, "start": 16.38, "end": 17.883},
+  {"kind": "en", "sentence": 4, "start": 18.592, "end": 19.962}
+ ]
+}
