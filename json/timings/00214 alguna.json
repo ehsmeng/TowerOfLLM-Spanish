@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 214,
+ "audio": "00214 alguna.mp3",
+ "audio_sha256": "b9a4461569ddc870d4335bfc89aaa64d5dd16ef77282b6a8f1fbe395062ec28f",
+ "duration": 51.058,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.708},
+  {"kind": "target", "sentence": 0, "start": 2.311, "end": 3.896},
+  {"kind": "en", "sentence": 0, "start": 4.56, "end": 5.725},
+  {"kind": "target", "sentence": 1, "start": 6.871, "end": 8.448},
+  {"kind": "en", "sentence": 1, "start": 9.078, "end": 10.216},
+  {"kind": "target", "sentence": 2, "start": 11.358, "end": 13.602},
+  {"kind": "en", "sentence": 2, "start": 14.265, "end": 16.288},
+  {"kind": "target", "sentence": 3, "start": 17.294, "end": 19.014},
+  {"kind": "en", "sentence": 3, "start": 19.618, "end": 20.694},
+  {"kind": "target", "sentence": 4, "start": 21.786, "end": 23.072},
+  {"kind": "en", "sentence": 4, "start": 23.799, "end": 24.92},
+  {"kind": "target", "sentence": 5, "start": 26.117, "end": 27.621},
+  {"kind": "en", "sentence": 5, "start": 28.342, "end": 29.235},
+  {"kind": "target", "sentence": 6, "start": 30.356, "end": 32.392},
+  {"kind": "en", "sentence": 6, "start": 33.063, "end": 34.391},
+  {"kind": "target", "sentence": 7, "start": 35.469, "end": 37.162},
+  {"kind": "en", "sentence": 7, "start": 37.919, "end": 39.454},
+  {"kind": "target", "sentence": 8, "start": 40.643, "end": 42.757},
+  {"kind": "en", "sentence": 8, "start": 43.312, "end": 45.247},
+  {"kind": "target", "sentence": 9, "start": 46.229, "end": 48.095},
+  {"kind": "en", "sentence": 9, "start": 48.758, "end": 50.08}
+ ]
+}

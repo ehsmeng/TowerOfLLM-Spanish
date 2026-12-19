@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 185,
+ "audio": "00185 durante.mp3",
+ "audio_sha256": "11db9fe7fb9d8b096f73f62e3f77912a1c5722ffd7665b015a7931789f6b6141",
+ "duration": 41.674,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.831},
+  {"kind": "target", "sentence": 0, "start": 2.448, "end": 4.081},
+  {"kind": "en", "sentence": 0, "start": 4.792, "end": 6.296},
+  {"kind": "target", "sentence": 1, "start": 7.424, "end": 9.055},
+  {"kind": "en", "sentence": 1, "start": 9.749, "end": 10.984},
+  {"kind": "target", "sentence": 2, "start": 12.043, "end": 14.461},
+  {"kind": "en", "sentence": 2, "start": 15.135, "end": 16.092},
+  {"kind": "target", "sentence": 3, "start": 17.217, "end": 18.659},
+  {"kind": "en", "sentence": 3, "start": 19.325, "end": 20.326},
+  {"kind": "target", "sentence": 4, "start": 21.518, "end": 23.301},
+  {"kind": "en", "sentence": 4, "start": 23.925, "end": 25.166},
+  {"kind": "target", "sentence": 5, "start": 26.208, "end": 28.622},
+  {"kind": "en", "sentence": 5, "start": 29.281, "end": 30.705},
+  {"kind": "target", "sentence": 6, "start": 31.803, "end": 33.175},
+  {"kind": "en", "sentence": 6, "start": 33.869, "end": 35.252},
+  {"kind": "target", "sentence": 7, "start": 36.327, "end": 38.429},
+  {"kind": "en", "sentence": 7, "start": 39.215, "end": 40.592}
+ ]
+}

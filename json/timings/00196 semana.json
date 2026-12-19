@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 196,
+ "audio": "00196 semana.mp3",
+ "audio_sha256": "ba4422cdfac8da6abe2267ab31bb86cb740562a33ad8f54a74e4fb531bf92c2b",
+ "duration": 50.86,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.767},
+  {"kind": "target", "sentence": 0, "start": 2.439, "end": 4.478},
+  {"kind": "en", "sentence": 0, "start": 5.156, "end": 6.583},
+  {"kind": "target", "sentence": 1, "start": 7.769, "end": 9.478},
+  {"kind": "en", "sentence": 1, "start": 10.146, "end": 11.152},
+  {"kind": "target", "sentence": 2, "start": 12.357, "end": 14.22},
+  {"kind": "en", "sentence": 2, "start": 14.813, "end": 16.049},
+  {"kind": "target", "sentence": 3, "start": 17.182, "end": 18.809},
+  {"kind": "en", "sentence": 3, "start": 19.464, "end": 20.485},
+  {"kind": "target", "sentence": 4, "start": 21.597, "end": 22.927},
+  {"kind": "en", "sentence": 4, "start": 23.617, "end": 24.434},
+  {"kind": "target", "sentence": 5, "start": 25.497, "end": 27.407},
+  {"kind": "en", "sentence": 5, "start": 28.03, "end": 29.237},
+  {"kind": "target", "sentence": 6, "start": 30.369, "end": 32.794},
+  {"kind": "en", "sentence": 6, "start": 33.466, "end": 34.947},
+  {"kind": "target", "sentence": 7, "start": 36.053, "end": 38.59},
+  {"kind": "en", "sentence": 7, "start": 39.338, "end": 40.895},
+  {"kind": "target", "sentence": 8, "start": 42.006, "end": 43.743},
+  {"kind": "en", "sentence": 8, "start": 44.297, "end": 45.832},
+  {"kind": "target", "sentence": 9, "start": 46.918, "end": 48.129},
+  {"kind": "en", "sentence": 9, "start": 48.691, "end": 49.786}
+ ]
+}

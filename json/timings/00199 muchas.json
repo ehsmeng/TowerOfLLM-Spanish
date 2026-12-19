@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 199,
+ "audio": "00199 muchas.mp3",
+ "audio_sha256": "6a7bd6825fe08f9c440302c0ad4b5712fec2845604c95453b84d7f5b3f0fc0ef",
+ "duration": 47.532,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.673},
+  {"kind": "target", "sentence": 0, "start": 2.42, "end": 4.239},
+  {"kind": "en", "sentence": 0, "start": 4.785, "end": 5.956},
+  {"kind": "target", "sentence": 1, "start": 7.002, "end": 8.798},
+  {"kind": "en", "sentence": 1, "start": 9.488, "end": 10.782},
+  {"kind": "target", "sentence": 2, "start": 11.94, "end": 13.448},
+  {"kind": "en", "sentence": 2, "start": 14.074, "end": 15.22},
+  {"kind": "target", "sentence": 3, "start": 16.38, "end": 17.784},
+  {"kind": "en", "sentence": 3, "start": 18.384, "end": 19.415},
+  {"kind": "target", "sentence": 4, "start": 20.464, "end": 22.041},
+  {"kind": "en", "sentence": 4, "start": 22.742, "end": 23.983},
+  {"kind": "target", "sentence": 5, "start": 25.111, "end": 27.634},
+  {"kind": "en", "sentence": 5, "start": 28.313, "end": 30.212},
+  {"kind": "target", "sentence": 6, "start": 31.252, "end": 33.055},
+  {"kind": "en", "sentence": 6, "start": 33.663, "end": 35.089},
+  {"kind": "target", "sentence": 7, "start": 36.203, "end": 38.328},
+  {"kind": "en", "sentence": 7, "start": 38.876, "end": 40.322},
+  {"kind": "target", "sentence": 8, "start": 41.245, "end": 44.182},
+  {"kind": "en", "sentence": 8, "start": 44.87, "end": 46.545}
+ ]
+}

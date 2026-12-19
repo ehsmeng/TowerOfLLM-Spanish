@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 188,
+ "audio": "00188 cuál.mp3",
+ "audio_sha256": "3e72e7bc73d29e44721d42a9eeef5e029cf8d82cf015ec5d0020dd2bc0663478",
+ "duration": 41.067,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.406},
+  {"kind": "target", "sentence": 0, "start": 2.037, "end": 2.821},
+  {"kind": "en", "sentence": 0, "start": 3.386, "end": 4.469},
+  {"kind": "target", "sentence": 1, "start": 5.585, "end": 6.519},
+  {"kind": "en", "sentence": 1, "start": 7.26, "end": 8.202},
+  {"kind": "target", "sentence": 2, "start": 9.336, "end": 10.412},
+  {"kind": "en", "sentence": 2, "start": 11.124, "end": 12.44},
+  {"kind": "target", "sentence": 3, "start": 13.396, "end": 14.283},
+  {"kind": "en", "sentence": 3, "start": 15.024, "end": 16.189},
+  {"kind": "target", "sentence": 4, "start": 17.28, "end": 18.218},
+  {"kind": "en", "sentence": 4, "start": 18.894, "end": 19.609},
+  {"kind": "target", "sentence": 5, "start": 20.719, "end": 21.658},
+  {"kind": "en", "sentence": 5, "start": 22.257, "end": 23.212},
+  {"kind": "target", "sentence": 6, "start": 24.374, "end": 26.226},
+  {"kind": "en", "sentence": 6, "start": 26.86, "end": 28.238},
+  {"kind": "target", "sentence": 7, "start": 29.296, "end": 30.523},
+  {"kind": "en", "sentence": 7, "start": 31.079, "end": 31.933},
+  {"kind": "target", "sentence": 8, "start": 33.008, "end": 33.875},
+  {"kind": "en", "sentence": 8, "start": 34.501, "end": 35.512},
+  {"kind": "target", "sentence": 9, "start": 36.634, "end": 38.103},
+  {"kind": "en", "sentence": 9, "start": 38.738, "end": 39.978}
+ ]
+}

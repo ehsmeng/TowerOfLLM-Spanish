@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 178,
+ "audio": "00178 perro.mp3",
+ "audio_sha256": "e6fbecbf5f05733c2a864141015d9fe6f1e5f4070d5799c3b6f4a23db070e4d4",
+ "duration": 44.51,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.743},
+  {"kind": "target", "sentence": 0, "start": 2.316, "end": 3.122},
+  {"kind": "en", "sentence": 0, "start": 3.888, "end": 4.627},
+  {"kind": "target", "sentence": 1, "start": 5.704, "end": 6.873},
+  {"kind": "en", "sentence": 1, "start": 7.542, "end": 8.382},
+  {"kind": "target", "sentence": 2, "start": 9.373, "end": 10.558},
+  {"kind": "en", "sentence": 2, "start": 11.268, "end": 12.207},
+  {"kind": "target", "sentence": 3, "start": 13.287, "end": 14.524},
+  {"kind": "en", "sentence": 3, "start": 15.156, "end": 16.036},
+  {"kind": "target", "sentence": 4, "start": 17.124, "end": 18.222},
+  {"kind": "en", "sentence": 4, "start": 18.881, "end": 19.664},
+  {"kind": "target", "sentence": 5, "start": 20.687, "end": 22.044},
+  {"kind": "en", "sentence": 5, "start": 22.748, "end": 23.765},
+  {"kind": "target", "sentence": 6, "start": 24.825, "end": 26.528},
+  {"kind": "en", "sentence": 6, "start": 27.15, "end": 28.495},
+  {"kind": "target", "sentence": 7, "start": 29.607, "end": 31.006},
+  {"kind": "en", "sentence": 7, "start": 31.709, "end": 32.906},
+  {"kind": "target", "sentence": 8, "start": 33.956, "end": 36.127},
+  {"kind": "en", "sentence": 8, "start": 36.836, "end": 38.431},
+  {"kind": "target", "sentence": 9, "start": 39.699, "end": 41.261},
+  {"kind": "en", "sentence": 9, "start": 42.04, "end": 43.378}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 200,
+ "audio": "00200 amigos.mp3",
+ "audio_sha256": "c2e1be5e08fba376e935482e8f43aa056392969ad6a2d2650bf20956b2a9dc3a",
+ "duration": 47.584,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.567},
+  {"kind": "target", "sentence": 0, "start": 2.329, "end": 3.362},
+  {"kind": "en", "sentence": 0, "start": 3.972, "end": 4.728},
+  {"kind": "target", "sentence": 1, "start": 5.689, "end": 6.965},
+  {"kind": "en", "sentence": 1, "start": 7.728, "end": 8.766},
+  {"kind": "target", "sentence": 2, "start": 9.858, "end": 10.904},
+  {"kind": "en", "sentence": 2, "start": 11.633, "end": 12.527},
+  {"kind": "target", "sentence": 3, "start": 13.584, "end": 15.71},
+  {"kind": "en", "sentence": 3, "start": 16.264, "end": 17.901},
+  {"kind": "target", "sentence": 4, "start": 18.907, "end": 20.357},
+  {"kind": "en", "sentence": 4, "start": 20.963, "end": 22.052},
+  {"kind": "target", "sentence": 5, "start": 23.179, "end": 25.023},
+  {"kind": "en", "sentence": 5, "start": 25.704, "end": 26.639},
+  {"kind": "target", "sentence": 6, "start": 27.718, "end": 28.876},
+  {"kind": "en", "sentence": 6, "start": 29.606, "end": 30.855},
+  {"kind": "target", "sentence": 7, "start": 32.039, "end": 35.168},
+  {"kind": "en", "sentence": 7, "start": 35.751, "end": 37.7},
+  {"kind": "target", "sentence": 8, "start": 38.725, "end": 40.213},
+  {"kind": "en", "sentence": 8, "start": 40.835, "end": 42.36},
+  {"kind": "target", "sentence": 9, "start": 43.381, "end": 44.898},
+  {"kind": "en", "sentence": 9, "start": 45.602, "end": 46.655}
+ ]
+}

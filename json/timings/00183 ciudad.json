@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 183,
+ "audio": "00183 ciudad.mp3",
+ "audio_sha256": "d70f356679f2492cbf955c2c3bfa2c6b6dc48ee793f049af2aa0b7c6a82a785e",
+ "duration": 37.548,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.56},
+  {"kind": "target", "sentence": 0, "start": 2.132, "end": 3.289},
+  {"kind": "en", "sentence": 0, "start": 3.92, "end": 4.613},
+  {"kind": "target", "sentence": 1, "start": 5.728, "end": 6.908},
+  {"kind": "en", "sentence": 1, "start": 7.472, "end": 8.713},
+  {"kind": "target", "sentence": 2, "start": 9.75, "end": 11.067},
+  {"kind": "en", "sentence": 2, "start": 11.744, "end": 12.8},
+  {"kind": "target", "sentence": 3, "start": 13.875, "end": 16.002},
+  {"kind": "en", "sentence": 3, "start": 16.661, "end": 18.498},
+  {"kind": "target", "sentence": 4, "start": 19.589, "end": 20.954},
+  {"kind": "en", "sentence": 4, "start": 21.524, "end": 22.597},
+  {"kind": "target", "sentence": 5, "start": 23.676, "end": 25.579},
+  {"kind": "en", "sentence": 5, "start": 26.177, "end": 27.52},
+  {"kind": "target", "sentence": 6, "start": 28.577, "end": 29.795},
+  {"kind": "en", "sentence": 6, "start": 30.517, "end": 31.529},
+  {"kind": "target", "sentence": 7, "start": 32.656, "end": 34.35},
+  {"kind": "en", "sentence": 7, "start": 34.929, "end": 36.475}
+ ]
+}
