@@ -6,8 +6,8 @@ audio file. Every sentence uses only words you have already met (an "n+1"
 course), so you can read and listen from the first page. The course teaches
 the Spanish of Spain.
 
-> **Status: in progress.** The first 250 words have their entries and
-> book; audio covers the first 200, and 201-250 is being recorded. The word list ([`json/words.json`](json/words.json)) already
+> **Status: in progress.** The first 250 words have their entries, book
+> and audio. The word list ([`json/words.json`](json/words.json)) already
 > ranks 5,000 forms in learning order.
 
 - **Book:** `first 250 spanish words.pdf` — the course as one printable PDF,
