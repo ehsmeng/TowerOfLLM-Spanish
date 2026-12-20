@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 233,
+ "audio": "00233 necesito.mp3",
+ "audio_sha256": "939ee5a67951b674bd014b3f31fed305d536ef46bea32d441412ef88171bb153",
+ "duration": 43.47,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.877},
+  {"kind": "target", "sentence": 0, "start": 2.603, "end": 3.683},
+  {"kind": "en", "sentence": 0, "start": 4.386, "end": 5.094},
+  {"kind": "target", "sentence": 1, "start": 6.171, "end": 7.238},
+  {"kind": "en", "sentence": 1, "start": 7.866, "end": 8.603},
+  {"kind": "target", "sentence": 2, "start": 9.668, "end": 10.782},
+  {"kind": "en", "sentence": 2, "start": 11.44, "end": 12.438},
+  {"kind": "target", "sentence": 3, "start": 13.537, "end": 14.577},
+  {"kind": "en", "sentence": 3, "start": 15.135, "end": 15.986},
+  {"kind": "target", "sentence": 4, "start": 17.124, "end": 18.579},
+  {"kind": "en", "sentence": 4, "start": 19.305, "end": 20.188},
+  {"kind": "target", "sentence": 5, "start": 21.331, "end": 22.753},
+  {"kind": "en", "sentence": 5, "start": 23.423, "end": 24.569},
+  {"kind": "target", "sentence": 6, "start": 25.655, "end": 26.993},
+  {"kind": "en", "sentence": 6, "start": 27.646, "end": 28.631},
+  {"kind": "target", "sentence": 7, "start": 29.729, "end": 31.374},
+  {"kind": "en", "sentence": 7, "start": 31.983, "end": 33.001},
+  {"kind": "target", "sentence": 8, "start": 34.052, "end": 36.332},
+  {"kind": "en", "sentence": 8, "start": 37.028, "end": 37.932},
+  {"kind": "target", "sentence": 9, "start": 39.096, "end": 40.548},
+  {"kind": "en", "sentence": 9, "start": 41.181, "end": 42.533}
+ ]
+}

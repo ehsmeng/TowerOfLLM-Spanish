@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 245,
+ "audio": "00245 pueden.mp3",
+ "audio_sha256": "1039b0e1ea9cfedd82a5df7b922c561fc1e31b0d80a754b55260d47c2fd42eb3",
+ "duration": 45.89,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.561},
+  {"kind": "target", "sentence": 0, "start": 2.13, "end": 3.194},
+  {"kind": "en", "sentence": 0, "start": 3.876, "end": 4.54},
+  {"kind": "target", "sentence": 1, "start": 5.75, "end": 7.459},
+  {"kind": "en", "sentence": 1, "start": 8.176, "end": 9.265},
+  {"kind": "target", "sentence": 2, "start": 10.359, "end": 11.832},
+  {"kind": "en", "sentence": 2, "start": 12.55, "end": 13.549},
+  {"kind": "target", "sentence": 3, "start": 14.626, "end": 15.797},
+  {"kind": "en", "sentence": 3, "start": 16.487, "end": 17.272},
+  {"kind": "target", "sentence": 4, "start": 18.435, "end": 19.956},
+  {"kind": "en", "sentence": 4, "start": 20.597, "end": 21.474},
+  {"kind": "target", "sentence": 5, "start": 22.514, "end": 23.914},
+  {"kind": "en", "sentence": 5, "start": 24.651, "end": 25.965},
+  {"kind": "target", "sentence": 6, "start": 27.035, "end": 29.006},
+  {"kind": "en", "sentence": 6, "start": 29.693, "end": 30.467},
+  {"kind": "target", "sentence": 7, "start": 31.56, "end": 33.433},
+  {"kind": "en", "sentence": 7, "start": 34.043, "end": 35.277},
+  {"kind": "target", "sentence": 8, "start": 36.466, "end": 38.706},
+  {"kind": "en", "sentence": 8, "start": 39.297, "end": 40.643},
+  {"kind": "target", "sentence": 9, "start": 41.599, "end": 43.119},
+  {"kind": "en", "sentence": 9, "start": 43.668, "end": 44.774}
+ ]
+}

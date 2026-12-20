@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 224,
+ "audio": "00224 puerta.mp3",
+ "audio_sha256": "285084cae0c80d1800b9f8c0b26308fe8e54516950b306f1b7421176092d7cfd",
+ "duration": 34.084,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.636},
+  {"kind": "target", "sentence": 0, "start": 2.24, "end": 3.481},
+  {"kind": "en", "sentence": 0, "start": 4.106, "end": 4.755},
+  {"kind": "target", "sentence": 1, "start": 5.791, "end": 7.061},
+  {"kind": "en", "sentence": 1, "start": 7.787, "end": 8.703},
+  {"kind": "target", "sentence": 2, "start": 9.861, "end": 11.062},
+  {"kind": "en", "sentence": 2, "start": 11.701, "end": 12.386},
+  {"kind": "target", "sentence": 3, "start": 13.44, "end": 14.562},
+  {"kind": "en", "sentence": 3, "start": 15.15, "end": 15.883},
+  {"kind": "target", "sentence": 4, "start": 16.948, "end": 18.336},
+  {"kind": "en", "sentence": 4, "start": 19.034, "end": 20.073},
+  {"kind": "target", "sentence": 5, "start": 21.106, "end": 22.617},
+  {"kind": "en", "sentence": 5, "start": 23.294, "end": 24.618},
+  {"kind": "target", "sentence": 6, "start": 25.575, "end": 27.254},
+  {"kind": "en", "sentence": 6, "start": 27.878, "end": 29.058},
+  {"kind": "target", "sentence": 7, "start": 30.217, "end": 31.709},
+  {"kind": "en", "sentence": 7, "start": 32.38, "end": 33.151}
+ ]
+}

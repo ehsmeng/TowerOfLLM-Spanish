@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 226,
+ "audio": "00226 momento.mp3",
+ "audio_sha256": "b57756a8a3027f879b9e893079a6e2d075aa10cd605cb9750682dde6424022e4",
+ "duration": 41.162,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.632},
+  {"kind": "target", "sentence": 0, "start": 2.16, "end": 3.67},
+  {"kind": "en", "sentence": 0, "start": 4.362, "end": 5.229},
+  {"kind": "target", "sentence": 1, "start": 6.215, "end": 7.166},
+  {"kind": "en", "sentence": 1, "start": 7.716, "end": 8.245},
+  {"kind": "target", "sentence": 2, "start": 9.432, "end": 10.478},
+  {"kind": "en", "sentence": 2, "start": 11.074, "end": 11.882},
+  {"kind": "target", "sentence": 3, "start": 12.885, "end": 14.633},
+  {"kind": "en", "sentence": 3, "start": 15.259, "end": 16.343},
+  {"kind": "target", "sentence": 4, "start": 17.408, "end": 18.438},
+  {"kind": "en", "sentence": 4, "start": 19.048, "end": 20.099},
+  {"kind": "target", "sentence": 5, "start": 21.18, "end": 22.207},
+  {"kind": "en", "sentence": 5, "start": 22.883, "end": 23.611},
+  {"kind": "target", "sentence": 6, "start": 24.662, "end": 25.888},
+  {"kind": "en", "sentence": 6, "start": 26.46, "end": 27.192},
+  {"kind": "target", "sentence": 7, "start": 28.256, "end": 30.026},
+  {"kind": "en", "sentence": 7, "start": 30.74, "end": 32.129},
+  {"kind": "target", "sentence": 8, "start": 33.23, "end": 34.335},
+  {"kind": "en", "sentence": 8, "start": 35.033, "end": 35.961},
+  {"kind": "target", "sentence": 9, "start": 37.001, "end": 38.542},
+  {"kind": "en", "sentence": 9, "start": 39.209, "end": 40.037}
+ ]
+}

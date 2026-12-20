@@ -1,0 +1,32 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 239,
+ "audio": "00239 hermano.mp3",
+ "audio_sha256": "1707b44b086c2a3c58b90d91e07d8914610ed9270d326d55182c653162278d44",
+ "duration": 47.3,
+ "method": "silence",
+ "lines": [
+  {"kind": "head", "start": 0.0, "end": 0.597},
+  {"kind": "target", "sentence": 0, "start": 2.204, "end": 2.982},
+  {"kind": "en", "sentence": 0, "start": 3.822, "end": 4.508},
+  {"kind": "target", "sentence": 1, "start": 5.494, "end": 6.721},
+  {"kind": "en", "sentence": 1, "start": 7.585, "end": 8.752},
+  {"kind": "target", "sentence": 2, "start": 9.787, "end": 11.184},
+  {"kind": "en", "sentence": 2, "start": 11.74, "end": 12.397},
+  {"kind": "target", "sentence": 3, "start": 13.482, "end": 14.841},
+  {"kind": "en", "sentence": 3, "start": 15.518, "end": 16.48},
+  {"kind": "target", "sentence": 4, "start": 17.549, "end": 19.102},
+  {"kind": "en", "sentence": 4, "start": 19.806, "end": 20.802},
+  {"kind": "target", "sentence": 5, "start": 21.885, "end": 23.729},
+  {"kind": "en", "sentence": 5, "start": 24.421, "end": 25.789},
+  {"kind": "target", "sentence": 6, "start": 26.868, "end": 28.605},
+  {"kind": "en", "sentence": 6, "start": 29.157, "end": 30.321},
+  {"kind": "target", "sentence": 7, "start": 31.469, "end": 33.763},
+  {"kind": "en", "sentence": 7, "start": 34.304, "end": 35.819},
+  {"kind": "target", "sentence": 8, "start": 36.96, "end": 39.772},
+  {"kind": "en", "sentence": 8, "start": 40.316, "end": 41.92},
+  {"kind": "target", "sentence": 9, "start": 42.925, "end": 44.45},
+  {"kind": "en", "sentence": 9, "start": 45.184, "end": 46.188}
+ ]
+}
