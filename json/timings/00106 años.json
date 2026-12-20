@@ -1,0 +1,30 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 106,
+ "audio": "00106 años.mp3",
+ "audio_sha256": "7e61af95b53a3286196b604eae3507ab5528828e3477d8921675e951ca09c2ea",
+ "duration": 38.578,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.025, "end": 0.67},
+  {"kind": "target", "sentence": 0, "start": 2.37, "end": 3.381},
+  {"kind": "en", "sentence": 0, "start": 3.95, "end": 4.658},
+  {"kind": "target", "sentence": 1, "start": 5.739, "end": 6.719},
+  {"kind": "en", "sentence": 1, "start": 7.283, "end": 8.138},
+  {"kind": "target", "sentence": 2, "start": 9.21, "end": 10.699},
+  {"kind": "en", "sentence": 2, "start": 11.352, "end": 12.759},
+  {"kind": "target", "sentence": 3, "start": 13.877, "end": 15.744},
+  {"kind": "en", "sentence": 3, "start": 16.408, "end": 17.932},
+  {"kind": "target", "sentence": 4, "start": 18.912, "end": 21.058},
+  {"kind": "en", "sentence": 4, "start": 21.61, "end": 23.009},
+  {"kind": "target", "sentence": 5, "start": 24.094, "end": 25.453},
+  {"kind": "en", "sentence": 5, "start": 26.023, "end": 26.984},
+  {"kind": "target", "sentence": 6, "start": 28.025, "end": 29.227},
+  {"kind": "en", "sentence": 6, "start": 29.777, "end": 30.401},
+  {"kind": "target", "sentence": 7, "start": 31.469, "end": 32.815},
+  {"kind": "en", "sentence": 7, "start": 33.363, "end": 34.141},
+  {"kind": "target", "sentence": 8, "start": 35.247, "end": 36.205},
+  {"kind": "en", "sentence": 8, "start": 36.915, "end": 37.605}
+ ]
+}

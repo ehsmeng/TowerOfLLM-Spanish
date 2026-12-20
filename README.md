@@ -52,6 +52,7 @@ The files are:
 first 250 spanish words.pdf   the book
 audio/00001 él.mp3            word 1, audio
 json/entries/00001 él.json    word 1, text: meanings, sentences, translations, notes
+json/timings/00001 él.json    word 1, when each line of its mp3 starts and ends (for apps)
 ...
 json/words.json               the word list in learning order (with frequency data)
 json/grammar.json             the grammar notes, each tied to the entry that introduces it

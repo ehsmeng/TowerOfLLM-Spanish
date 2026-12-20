@@ -1,0 +1,20 @@
+{
+ "schema_version": 1,
+ "language": "es",
+ "order": 7,
+ "audio": "00007 yo.mp3",
+ "audio_sha256": "38d6a303103e4335ee0ec2bc006b18f46ec4c7e035d8f86d40f7c67aaa46ef0c",
+ "duration": 15.541,
+ "method": "generator",
+ "lines": [
+  {"kind": "head", "start": 0.012, "end": 0.426},
+  {"kind": "target", "sentence": 0, "start": 1.995, "end": 2.296},
+  {"kind": "en", "sentence": 0, "start": 2.962, "end": 3.351},
+  {"kind": "target", "sentence": 1, "start": 4.274, "end": 4.714},
+  {"kind": "en", "sentence": 1, "start": 5.338, "end": 5.863},
+  {"kind": "target", "sentence": 2, "start": 6.916, "end": 8.852},
+  {"kind": "en", "sentence": 2, "start": 9.432, "end": 10.443},
+  {"kind": "target", "sentence": 3, "start": 11.503, "end": 12.737},
+  {"kind": "en", "sentence": 3, "start": 13.398, "end": 14.536}
+ ]
+}
