@@ -95,5 +95,9 @@ through: corrections are welcome as issues on the
   [Sharvard corpus](https://datashare.ed.ac.uk/handle/10283/574) (Aubanel,
   García Lecumberri and Cooke, 2014), licensed under
   [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **The audio is synthetic.** No person recorded this course: the Spanish
+  voice was made by imitating a short reference recording of a real speaker
+  (credited above), and the English lines use Chatterbox's built-in voice. No
+  speaker endorses this project or is affiliated with it.
 - The tools that generate the course are MIT-licensed, in
   [TowerOfLLM](https://github.com/ehsmeng/TowerOfLLM).
