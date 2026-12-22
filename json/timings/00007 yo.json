@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 7,
  "audio": "00007 yo.mp3",
@@ -7,14 +7,14 @@
  "duration": 15.541,
  "method": "generator",
  "lines": [
-  {"kind": "head", "start": 0.012, "end": 0.426},
-  {"kind": "target", "sentence": 0, "start": 1.995, "end": 2.296},
-  {"kind": "en", "sentence": 0, "start": 2.962, "end": 3.351},
-  {"kind": "target", "sentence": 1, "start": 4.274, "end": 4.714},
-  {"kind": "en", "sentence": 1, "start": 5.338, "end": 5.863},
-  {"kind": "target", "sentence": 2, "start": 6.916, "end": 8.852},
-  {"kind": "en", "sentence": 2, "start": 9.432, "end": 10.443},
-  {"kind": "target", "sentence": 3, "start": 11.503, "end": 12.737},
-  {"kind": "en", "sentence": 3, "start": 13.398, "end": 14.536}
+  {"kind": "head", "start": 0.012, "end": 0.426, "text": "yo"},
+  {"kind": "target", "sentence": 0, "start": 1.995, "end": 2.296, "text": "¿Yo?"},
+  {"kind": "en", "sentence": 0, "start": 2.962, "end": 3.351, "text": "Me?"},
+  {"kind": "target", "sentence": 1, "start": 4.274, "end": 4.714, "text": "Yo no."},
+  {"kind": "en", "sentence": 1, "start": 5.338, "end": 5.863, "text": "Not me."},
+  {"kind": "target", "sentence": 2, "start": 6.916, "end": 8.852, "text": "Él no está aquí; yo sí."},
+  {"kind": "en", "sentence": 2, "start": 9.432, "end": 10.443, "text": "He isn't here; I am."},
+  {"kind": "target", "sentence": 3, "start": 11.503, "end": 12.737, "text": "Ella no; yo sí."},
+  {"kind": "en", "sentence": 3, "start": 13.398, "end": 14.536, "text": "She doesn't; I do."}
  ]
 }

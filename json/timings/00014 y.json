@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 14,
  "audio": "00014 y.mp3",
@@ -7,20 +7,20 @@
  "duration": 36.999,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.459},
-  {"kind": "target", "sentence": 0, "start": 1.993, "end": 4.532},
-  {"kind": "en", "sentence": 0, "start": 5.287, "end": 6.983},
-  {"kind": "target", "sentence": 1, "start": 7.976, "end": 10.547},
-  {"kind": "en", "sentence": 1, "start": 11.143, "end": 12.659},
-  {"kind": "target", "sentence": 2, "start": 13.73, "end": 14.207},
-  {"kind": "en", "sentence": 2, "start": 14.927, "end": 15.681},
-  {"kind": "target", "sentence": 3, "start": 16.793, "end": 18.908},
-  {"kind": "en", "sentence": 3, "start": 19.499, "end": 20.85},
-  {"kind": "target", "sentence": 4, "start": 21.842, "end": 23.78},
-  {"kind": "en", "sentence": 4, "start": 24.427, "end": 25.807},
-  {"kind": "target", "sentence": 5, "start": 26.84, "end": 28.884},
-  {"kind": "en", "sentence": 5, "start": 29.612, "end": 31.116},
-  {"kind": "target", "sentence": 6, "start": 32.323, "end": 34.13},
-  {"kind": "en", "sentence": 6, "start": 34.741, "end": 35.948}
+  {"kind": "head", "start": 0.0, "end": 0.459, "text": "y"},
+  {"kind": "target", "sentence": 0, "start": 1.993, "end": 4.532, "text": "Estoy en Sevilla y ella está en Londres."},
+  {"kind": "en", "sentence": 0, "start": 5.287, "end": 6.983, "text": "I'm in Seville and she's in London."},
+  {"kind": "target", "sentence": 1, "start": 7.976, "end": 10.547, "text": "Ana está en casa y Charlie está aquí."},
+  {"kind": "en", "sentence": 1, "start": 11.143, "end": 12.659, "text": "Ana is at home and Charlie is here."},
+  {"kind": "target", "sentence": 2, "start": 13.73, "end": 14.207, "text": "¿Y él?"},
+  {"kind": "en", "sentence": 2, "start": 14.927, "end": 15.681, "text": "What about him?"},
+  {"kind": "target", "sentence": 3, "start": 16.793, "end": 18.908, "text": "—Estoy en casa. —¿Y María?"},
+  {"kind": "en", "sentence": 3, "start": 19.499, "end": 20.85, "text": "\"I'm at home.\" \"And María?\""},
+  {"kind": "target", "sentence": 4, "start": 21.842, "end": 23.78, "text": "Es Elena y está en Madrid."},
+  {"kind": "en", "sentence": 4, "start": 24.427, "end": 25.807, "text": "It's Elena, and she's in Madrid."},
+  {"kind": "target", "sentence": 5, "start": 26.84, "end": 28.884, "text": "Es una casa y está en Barcelona."},
+  {"kind": "en", "sentence": 5, "start": 29.612, "end": 31.116, "text": "It's a house, and it's in Barcelona."},
+  {"kind": "target", "sentence": 6, "start": 32.323, "end": 34.13, "text": "¿Y ella? ¿Está aquí?"},
+  {"kind": "en", "sentence": 6, "start": 34.741, "end": 35.948, "text": "And her? Is she here?"}
  ]
 }

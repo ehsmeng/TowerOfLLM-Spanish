@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 172,
  "audio": "00172 tus.mp3",
@@ -7,18 +7,18 @@
  "duration": 30.301,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.424},
-  {"kind": "target", "sentence": 0, "start": 2.003, "end": 3.479},
-  {"kind": "en", "sentence": 0, "start": 4.301, "end": 5.125},
-  {"kind": "target", "sentence": 1, "start": 6.117, "end": 7.943},
-  {"kind": "en", "sentence": 1, "start": 8.502, "end": 9.791},
-  {"kind": "target", "sentence": 2, "start": 10.908, "end": 12.432},
-  {"kind": "en", "sentence": 2, "start": 13.109, "end": 14.064},
-  {"kind": "target", "sentence": 3, "start": 15.213, "end": 17.43},
-  {"kind": "en", "sentence": 3, "start": 18.019, "end": 19.698},
-  {"kind": "target", "sentence": 4, "start": 20.725, "end": 22.426},
-  {"kind": "en", "sentence": 4, "start": 23.177, "end": 24.239},
-  {"kind": "target", "sentence": 5, "start": 25.357, "end": 27.104},
-  {"kind": "en", "sentence": 5, "start": 27.731, "end": 29.324}
+  {"kind": "head", "start": 0.0, "end": 0.424, "text": "tus"},
+  {"kind": "target", "sentence": 0, "start": 2.003, "end": 3.479, "text": "¿Dónde están tus cosas?"},
+  {"kind": "en", "sentence": 0, "start": 4.301, "end": 5.125, "text": "Where are your things?"},
+  {"kind": "target", "sentence": 1, "start": 6.117, "end": 7.943, "text": "Tus cosas están en mi coche."},
+  {"kind": "en", "sentence": 1, "start": 8.502, "end": 9.791, "text": "Your things are in my car."},
+  {"kind": "target", "sentence": 2, "start": 10.908, "end": 12.432, "text": "No quiero tus cosas aquí."},
+  {"kind": "en", "sentence": 2, "start": 13.109, "end": 14.064, "text": "I don't want your things here."},
+  {"kind": "target", "sentence": 3, "start": 15.213, "end": 17.43, "text": "Todas tus cosas están en casa de María."},
+  {"kind": "en", "sentence": 3, "start": 18.019, "end": 19.698, "text": "All your things are at María's place."},
+  {"kind": "target", "sentence": 4, "start": 20.725, "end": 22.426, "text": "Puedes hacer tus cosas después."},
+  {"kind": "en", "sentence": 4, "start": 23.177, "end": 24.239, "text": "You can do your stuff later."},
+  {"kind": "target", "sentence": 5, "start": 25.357, "end": 27.104, "text": "Tus cosas son tus cosas."},
+  {"kind": "en", "sentence": 5, "start": 27.731, "end": 29.324, "text": "Your business is your business."}
  ]
 }

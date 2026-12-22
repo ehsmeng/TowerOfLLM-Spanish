@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 1,
  "audio": "00001 él.mp3",
@@ -7,10 +7,10 @@
  "duration": 8.454,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.53},
-  {"kind": "target", "sentence": 0, "start": 2.233, "end": 2.662},
-  {"kind": "en", "sentence": 0, "start": 3.264, "end": 3.575},
-  {"kind": "target", "sentence": 1, "start": 4.679, "end": 5.872},
-  {"kind": "en", "sentence": 1, "start": 6.418, "end": 7.355}
+  {"kind": "head", "start": 0.0, "end": 0.53, "text": "él"},
+  {"kind": "target", "sentence": 0, "start": 2.233, "end": 2.662, "text": "¿Él?"},
+  {"kind": "en", "sentence": 0, "start": 3.264, "end": 3.575, "text": "Him?"},
+  {"kind": "target", "sentence": 1, "start": 4.679, "end": 5.872, "text": "María está con él."},
+  {"kind": "en", "sentence": 1, "start": 6.418, "end": 7.355, "text": "María is with him."}
  ]
 }

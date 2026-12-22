@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 46,
  "audio": "00046 me.mp3",
@@ -7,18 +7,18 @@
  "duration": 29.501,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.448},
-  {"kind": "target", "sentence": 0, "start": 1.986, "end": 3.128},
-  {"kind": "en", "sentence": 0, "start": 3.821, "end": 5.34},
-  {"kind": "target", "sentence": 1, "start": 6.456, "end": 7.515},
-  {"kind": "en", "sentence": 1, "start": 8.155, "end": 9.243},
-  {"kind": "target", "sentence": 2, "start": 10.364, "end": 11.065},
-  {"kind": "en", "sentence": 2, "start": 11.677, "end": 12.428},
-  {"kind": "target", "sentence": 3, "start": 13.564, "end": 14.753},
-  {"kind": "en", "sentence": 3, "start": 15.508, "end": 16.659},
-  {"kind": "target", "sentence": 4, "start": 17.767, "end": 20.007},
-  {"kind": "en", "sentence": 4, "start": 20.596, "end": 22.836},
-  {"kind": "target", "sentence": 5, "start": 23.973, "end": 26.071},
-  {"kind": "en", "sentence": 5, "start": 26.65, "end": 28.488}
+  {"kind": "head", "start": 0.0, "end": 0.448, "text": "me"},
+  {"kind": "target", "sentence": 0, "start": 1.986, "end": 3.128, "text": "Antonio no me quiere."},
+  {"kind": "en", "sentence": 0, "start": 3.821, "end": 5.34, "text": "Antonio doesn't love me."},
+  {"kind": "target", "sentence": 1, "start": 6.456, "end": 7.515, "text": "Esta me está bien."},
+  {"kind": "en", "sentence": 1, "start": 8.155, "end": 9.243, "text": "This one fits me."},
+  {"kind": "target", "sentence": 2, "start": 10.364, "end": 11.065, "text": "¿Me está bien?"},
+  {"kind": "en", "sentence": 2, "start": 11.677, "end": 12.428, "text": "Does it fit me?"},
+  {"kind": "target", "sentence": 3, "start": 13.564, "end": 14.753, "text": "Este no me está bien."},
+  {"kind": "en", "sentence": 3, "start": 15.508, "end": 16.659, "text": "This one doesn't fit me."},
+  {"kind": "target", "sentence": 4, "start": 17.767, "end": 20.007, "text": "Esta me está muy bien, pero este no."},
+  {"kind": "en", "sentence": 4, "start": 20.596, "end": 22.836, "text": "This one fits me really well, but this other one doesn't."},
+  {"kind": "target", "sentence": 5, "start": 23.973, "end": 26.071, "text": "Me quiero, y eso está muy bien."},
+  {"kind": "en", "sentence": 5, "start": 26.65, "end": 28.488, "text": "I love myself, and that's great."}
  ]
 }

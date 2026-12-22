@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 43,
  "audio": "00043 del.mp3",
@@ -7,18 +7,18 @@
  "duration": 35.716,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.55},
-  {"kind": "target", "sentence": 0, "start": 2.189, "end": 4.162},
-  {"kind": "en", "sentence": 0, "start": 4.745, "end": 6.489},
-  {"kind": "target", "sentence": 1, "start": 7.532, "end": 9.556},
-  {"kind": "en", "sentence": 1, "start": 10.304, "end": 12.068},
-  {"kind": "target", "sentence": 2, "start": 13.195, "end": 15.048},
-  {"kind": "en", "sentence": 2, "start": 15.757, "end": 17.149},
-  {"kind": "target", "sentence": 3, "start": 18.236, "end": 19.178},
-  {"kind": "en", "sentence": 3, "start": 19.782, "end": 20.922},
-  {"kind": "target", "sentence": 4, "start": 21.965, "end": 25.166},
-  {"kind": "en", "sentence": 4, "start": 25.851, "end": 28.573},
-  {"kind": "target", "sentence": 5, "start": 29.74, "end": 32.298},
-  {"kind": "en", "sentence": 5, "start": 32.927, "end": 34.813}
+  {"kind": "head", "start": 0.0, "end": 0.55, "text": "del"},
+  {"kind": "target", "sentence": 0, "start": 2.189, "end": 4.162, "text": "Es la casa del que está con Sandra."},
+  {"kind": "en", "sentence": 0, "start": 4.745, "end": 6.489, "text": "It's the house of the guy who's with Sandra."},
+  {"kind": "target", "sentence": 1, "start": 7.532, "end": 9.556, "text": "Es el libro del hombre que está aquí."},
+  {"kind": "en", "sentence": 1, "start": 10.304, "end": 12.068, "text": "It's the book belonging to the man who's here."},
+  {"kind": "target", "sentence": 2, "start": 13.195, "end": 15.048, "text": "Este es Marcus, del trabajo."},
+  {"kind": "en", "sentence": 2, "start": 15.757, "end": 17.149, "text": "This is Marcus, from work."},
+  {"kind": "target", "sentence": 3, "start": 18.236, "end": 19.178, "text": "Soy del Madrid."},
+  {"kind": "en", "sentence": 3, "start": 19.782, "end": 20.922, "text": "I'm a Real Madrid fan."},
+  {"kind": "target", "sentence": 4, "start": 21.965, "end": 25.166, "text": "Antonio es del Barcelona, pero yo soy del Madrid."},
+  {"kind": "en", "sentence": 4, "start": 25.851, "end": 28.573, "text": "Antonio supports Barcelona, but I support Real Madrid."},
+  {"kind": "target", "sentence": 5, "start": 29.74, "end": 32.298, "text": "¿Leanna es del Madrid? ¡Qué bien!"},
+  {"kind": "en", "sentence": 5, "start": 32.927, "end": 34.813, "text": "Leanna supports Real Madrid? Great!"}
  ]
 }

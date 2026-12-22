@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 3,
  "audio": "00003 no.mp3",
@@ -7,18 +7,18 @@
  "duration": 25.353,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.451},
-  {"kind": "target", "sentence": 0, "start": 2.054, "end": 2.703},
-  {"kind": "en", "sentence": 0, "start": 3.331, "end": 4.085},
-  {"kind": "target", "sentence": 1, "start": 5.143, "end": 6.184},
-  {"kind": "en", "sentence": 1, "start": 6.867, "end": 7.987},
-  {"kind": "target", "sentence": 2, "start": 9.037, "end": 9.864},
-  {"kind": "en", "sentence": 2, "start": 10.542, "end": 11.376},
-  {"kind": "target", "sentence": 3, "start": 12.515, "end": 13.535},
-  {"kind": "en", "sentence": 3, "start": 14.145, "end": 15.143},
-  {"kind": "target", "sentence": 4, "start": 16.256, "end": 17.846},
-  {"kind": "en", "sentence": 4, "start": 18.392, "end": 19.911},
-  {"kind": "target", "sentence": 5, "start": 20.9, "end": 22.348},
-  {"kind": "en", "sentence": 5, "start": 23.013, "end": 24.271}
+  {"kind": "head", "start": 0.0, "end": 0.451, "text": "no"},
+  {"kind": "target", "sentence": 0, "start": 2.054, "end": 2.703, "text": "No está."},
+  {"kind": "en", "sentence": 0, "start": 3.331, "end": 4.085, "text": "He's not in."},
+  {"kind": "target", "sentence": 1, "start": 5.143, "end": 6.184, "text": "Antonio no está."},
+  {"kind": "en", "sentence": 1, "start": 6.867, "end": 7.987, "text": "Antonio isn't in."},
+  {"kind": "target", "sentence": 2, "start": 9.037, "end": 9.864, "text": "Él no está."},
+  {"kind": "en", "sentence": 2, "start": 10.542, "end": 11.376, "text": "He isn't in."},
+  {"kind": "target", "sentence": 3, "start": 12.515, "end": 13.535, "text": "¿No está Sandra?"},
+  {"kind": "en", "sentence": 3, "start": 14.145, "end": 15.143, "text": "Isn't Sandra in?"},
+  {"kind": "target", "sentence": 4, "start": 16.256, "end": 17.846, "text": "—¿Está Nuria? —No."},
+  {"kind": "en", "sentence": 4, "start": 18.392, "end": 19.911, "text": "\"Is Nuria in?\" \"No.\""},
+  {"kind": "target", "sentence": 5, "start": 20.9, "end": 22.348, "text": "No, Carlos no está."},
+  {"kind": "en", "sentence": 5, "start": 23.013, "end": 24.271, "text": "No, Carlos isn't in."}
  ]
 }

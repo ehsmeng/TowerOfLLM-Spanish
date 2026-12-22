@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 184,
  "audio": "00184 toda.mp3",
@@ -7,20 +7,20 @@
  "duration": 34.684,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.416},
-  {"kind": "target", "sentence": 0, "start": 2.054, "end": 4.098},
-  {"kind": "en", "sentence": 0, "start": 4.744, "end": 6.002},
-  {"kind": "target", "sentence": 1, "start": 7.103, "end": 9.139},
-  {"kind": "en", "sentence": 1, "start": 9.794, "end": 11.149},
-  {"kind": "target", "sentence": 2, "start": 12.249, "end": 14.129},
-  {"kind": "en", "sentence": 2, "start": 14.844, "end": 15.863},
-  {"kind": "target", "sentence": 3, "start": 17.02, "end": 18.351},
-  {"kind": "en", "sentence": 3, "start": 19.05, "end": 20.312},
-  {"kind": "target", "sentence": 4, "start": 21.573, "end": 22.912},
-  {"kind": "en", "sentence": 4, "start": 23.598, "end": 24.461},
-  {"kind": "target", "sentence": 5, "start": 25.547, "end": 27.291},
-  {"kind": "en", "sentence": 5, "start": 27.931, "end": 29.441},
-  {"kind": "target", "sentence": 6, "start": 30.525, "end": 32.141},
-  {"kind": "en", "sentence": 6, "start": 32.846, "end": 33.635}
+  {"kind": "head", "start": 0.0, "end": 0.416, "text": "toda"},
+  {"kind": "target", "sentence": 0, "start": 2.054, "end": 4.098, "text": "Tengo trabajo para toda la noche."},
+  {"kind": "en", "sentence": 0, "start": 4.744, "end": 6.002, "text": "I have work for the whole night."},
+  {"kind": "target", "sentence": 1, "start": 7.103, "end": 9.139, "text": "Toda la ciudad sabe lo que hizo."},
+  {"kind": "en", "sentence": 1, "start": 9.794, "end": 11.149, "text": "The whole city knows what he did."},
+  {"kind": "target", "sentence": 2, "start": 12.249, "end": 14.129, "text": "Es el trabajo de toda una vida."},
+  {"kind": "en", "sentence": 2, "start": 14.844, "end": 15.863, "text": "It's a lifetime's work."},
+  {"kind": "target", "sentence": 3, "start": 17.02, "end": 18.351, "text": "Toda la casa es para ti."},
+  {"kind": "en", "sentence": 3, "start": 19.05, "end": 20.312, "text": "The whole house is for you."},
+  {"kind": "target", "sentence": 4, "start": 21.573, "end": 22.912, "text": "Tenemos toda la noche."},
+  {"kind": "en", "sentence": 4, "start": 23.598, "end": 24.461, "text": "We have all night."},
+  {"kind": "target", "sentence": 5, "start": 25.547, "end": 27.291, "text": "Hoy estoy en casa toda la tarde."},
+  {"kind": "en", "sentence": 5, "start": 27.931, "end": 29.441, "text": "Today I'm at home all afternoon."},
+  {"kind": "target", "sentence": 6, "start": 30.525, "end": 32.141, "text": "Toda la gente está aquí."},
+  {"kind": "en", "sentence": 6, "start": 32.846, "end": 33.635, "text": "Everyone is here."}
  ]
 }

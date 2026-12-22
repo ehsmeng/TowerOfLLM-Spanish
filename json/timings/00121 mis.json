@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 121,
  "audio": "00121 mis.mp3",
@@ -7,14 +7,14 @@
  "duration": 20.694,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.487},
-  {"kind": "target", "sentence": 0, "start": 2.219, "end": 3.745},
-  {"kind": "en", "sentence": 0, "start": 4.331, "end": 5.497},
-  {"kind": "target", "sentence": 1, "start": 6.438, "end": 7.424},
-  {"kind": "en", "sentence": 1, "start": 7.973, "end": 8.971},
-  {"kind": "target", "sentence": 2, "start": 9.983, "end": 11.755},
-  {"kind": "en", "sentence": 2, "start": 12.455, "end": 13.896},
-  {"kind": "target", "sentence": 3, "start": 15.07, "end": 17.348},
-  {"kind": "en", "sentence": 3, "start": 18.073, "end": 19.705}
+  {"kind": "head", "start": 0.0, "end": 0.487, "text": "mis"},
+  {"kind": "target", "sentence": 0, "start": 2.219, "end": 3.745, "text": "Mis amigos están en Madrid."},
+  {"kind": "en", "sentence": 0, "start": 4.331, "end": 5.497, "text": "My friends are in Madrid."},
+  {"kind": "target", "sentence": 1, "start": 6.438, "end": 7.424, "text": "Tengo mis años."},
+  {"kind": "en", "sentence": 1, "start": 7.973, "end": 8.971, "text": "I'm not that young anymore."},
+  {"kind": "target", "sentence": 2, "start": 9.983, "end": 11.755, "text": "Para mis años, estoy muy bien."},
+  {"kind": "en", "sentence": 2, "start": 12.455, "end": 13.896, "text": "For my age, I'm doing very well."},
+  {"kind": "target", "sentence": 3, "start": 15.07, "end": 17.348, "text": "Con mis años, ya no puedo hacer eso."},
+  {"kind": "en", "sentence": 3, "start": 18.073, "end": 19.705, "text": "At my age, I can't do that anymore."}
  ]
 }

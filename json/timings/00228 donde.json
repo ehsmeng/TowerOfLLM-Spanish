@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 228,
  "audio": "00228 donde.mp3",
@@ -7,20 +7,20 @@
  "duration": 35.321,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.77},
-  {"kind": "target", "sentence": 0, "start": 2.445, "end": 3.75},
-  {"kind": "en", "sentence": 0, "start": 4.432, "end": 5.314},
-  {"kind": "target", "sentence": 1, "start": 6.437, "end": 8.227},
-  {"kind": "en", "sentence": 1, "start": 8.86, "end": 9.991},
-  {"kind": "target", "sentence": 2, "start": 11.016, "end": 13.207},
-  {"kind": "en", "sentence": 2, "start": 13.898, "end": 15.29},
-  {"kind": "target", "sentence": 3, "start": 16.372, "end": 18.198},
-  {"kind": "en", "sentence": 3, "start": 18.846, "end": 20.215},
-  {"kind": "target", "sentence": 4, "start": 21.348, "end": 23.348},
-  {"kind": "en", "sentence": 4, "start": 23.938, "end": 25.33},
-  {"kind": "target", "sentence": 5, "start": 26.522, "end": 28.126},
-  {"kind": "en", "sentence": 5, "start": 28.792, "end": 29.915},
-  {"kind": "target", "sentence": 6, "start": 31.013, "end": 32.402},
-  {"kind": "en", "sentence": 6, "start": 33.075, "end": 34.257}
+  {"kind": "head", "start": 0.0, "end": 0.77, "text": "donde"},
+  {"kind": "target", "sentence": 0, "start": 2.445, "end": 3.75, "text": "Está donde siempre."},
+  {"kind": "en", "sentence": 0, "start": 4.432, "end": 5.314, "text": "It's where it always is."},
+  {"kind": "target", "sentence": 1, "start": 6.437, "end": 8.227, "text": "Allí es donde estaba el perro."},
+  {"kind": "en", "sentence": 1, "start": 8.86, "end": 9.991, "text": "That's where the dog was."},
+  {"kind": "target", "sentence": 2, "start": 11.016, "end": 13.207, "text": "Este es el lugar donde estaba el coche."},
+  {"kind": "en", "sentence": 2, "start": 13.898, "end": 15.29, "text": "This is the place where the car was."},
+  {"kind": "target", "sentence": 3, "start": 16.372, "end": 18.198, "text": "Es la ciudad donde está mi madre."},
+  {"kind": "en", "sentence": 3, "start": 18.846, "end": 20.215, "text": "It's the city where my mother is."},
+  {"kind": "target", "sentence": 4, "start": 21.348, "end": 23.348, "text": "Madrid es donde está mi trabajo."},
+  {"kind": "en", "sentence": 4, "start": 23.938, "end": 25.33, "text": "Madrid is where my job is."},
+  {"kind": "target", "sentence": 5, "start": 26.522, "end": 28.126, "text": "Aquí es donde tengo el coche."},
+  {"kind": "en", "sentence": 5, "start": 28.792, "end": 29.915, "text": "This is where I keep the car."},
+  {"kind": "target", "sentence": 6, "start": 31.013, "end": 32.402, "text": "No hay agua donde estoy."},
+  {"kind": "en", "sentence": 6, "start": 33.075, "end": 34.257, "text": "There's no water where I am."}
  ]
 }

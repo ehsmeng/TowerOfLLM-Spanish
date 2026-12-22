@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 2,
  "audio": "00002 está.mp3",
@@ -7,16 +7,16 @@
  "duration": 19.724,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.808},
-  {"kind": "target", "sentence": 0, "start": 2.395, "end": 3.341},
-  {"kind": "en", "sentence": 0, "start": 3.93, "end": 4.778},
-  {"kind": "target", "sentence": 1, "start": 5.924, "end": 6.755},
-  {"kind": "en", "sentence": 1, "start": 7.409, "end": 8.641},
-  {"kind": "target", "sentence": 2, "start": 9.62, "end": 10.325},
-  {"kind": "en", "sentence": 2, "start": 11.045, "end": 11.922},
-  {"kind": "target", "sentence": 3, "start": 12.852, "end": 13.912},
-  {"kind": "en", "sentence": 3, "start": 14.526, "end": 15.302},
-  {"kind": "target", "sentence": 4, "start": 16.409, "end": 17.592},
-  {"kind": "en", "sentence": 4, "start": 18.12, "end": 18.755}
+  {"kind": "head", "start": 0.0, "end": 0.808, "text": "está"},
+  {"kind": "target", "sentence": 0, "start": 2.395, "end": 3.341, "text": "¿Está Antonio?"},
+  {"kind": "en", "sentence": 0, "start": 3.93, "end": 4.778, "text": "Is Antonio in?"},
+  {"kind": "target", "sentence": 1, "start": 5.924, "end": 6.755, "text": "María está."},
+  {"kind": "en", "sentence": 1, "start": 7.409, "end": 8.641, "text": "María is in."},
+  {"kind": "target", "sentence": 2, "start": 9.62, "end": 10.325, "text": "¿Está él?"},
+  {"kind": "en", "sentence": 2, "start": 11.045, "end": 11.922, "text": "Is he in?"},
+  {"kind": "target", "sentence": 3, "start": 12.852, "end": 13.912, "text": "¿Está Carlos?"},
+  {"kind": "en", "sentence": 3, "start": 14.526, "end": 15.302, "text": "Is Carlos there?"},
+  {"kind": "target", "sentence": 4, "start": 16.409, "end": 17.592, "text": "¿Está usted bien?"},
+  {"kind": "en", "sentence": 4, "start": 18.12, "end": 18.755, "text": "Are you (formal) okay?"}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 13,
  "audio": "00013 una.mp3",
@@ -7,18 +7,18 @@
  "duration": 27.699,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.533},
-  {"kind": "target", "sentence": 0, "start": 2.061, "end": 2.88},
-  {"kind": "en", "sentence": 0, "start": 3.555, "end": 4.255},
-  {"kind": "target", "sentence": 1, "start": 5.312, "end": 6.196},
-  {"kind": "en", "sentence": 1, "start": 6.879, "end": 7.557},
-  {"kind": "target", "sentence": 2, "start": 8.689, "end": 10.881},
-  {"kind": "en", "sentence": 2, "start": 11.59, "end": 12.943},
-  {"kind": "target", "sentence": 3, "start": 14.034, "end": 15.729},
-  {"kind": "en", "sentence": 3, "start": 16.481, "end": 17.588},
-  {"kind": "target", "sentence": 4, "start": 18.719, "end": 20.081},
-  {"kind": "en", "sentence": 4, "start": 20.799, "end": 22.022},
-  {"kind": "target", "sentence": 5, "start": 23.081, "end": 24.658},
-  {"kind": "en", "sentence": 5, "start": 25.319, "end": 26.651}
+  {"kind": "head", "start": 0.0, "end": 0.533, "text": "una"},
+  {"kind": "target", "sentence": 0, "start": 2.061, "end": 2.88, "text": "Es una casa."},
+  {"kind": "en", "sentence": 0, "start": 3.555, "end": 4.255, "text": "It's a house."},
+  {"kind": "target", "sentence": 1, "start": 5.312, "end": 6.196, "text": "¿Es una casa?"},
+  {"kind": "en", "sentence": 1, "start": 6.879, "end": 7.557, "text": "Is it a house?"},
+  {"kind": "target", "sentence": 2, "start": 8.689, "end": 10.881, "text": "Laura está en una casa en París."},
+  {"kind": "en", "sentence": 2, "start": 11.59, "end": 12.943, "text": "Laura is in a house in Paris."},
+  {"kind": "target", "sentence": 3, "start": 14.034, "end": 15.729, "text": "Estoy en una casa en Sevilla."},
+  {"kind": "en", "sentence": 3, "start": 16.481, "end": 17.588, "text": "I'm in a house in Seville."},
+  {"kind": "target", "sentence": 4, "start": 18.719, "end": 20.081, "text": "No, no es una casa."},
+  {"kind": "en", "sentence": 4, "start": 20.799, "end": 22.022, "text": "No, it isn't a house."},
+  {"kind": "target", "sentence": 5, "start": 23.081, "end": 24.658, "text": "Es una casa, no dos."},
+  {"kind": "en", "sentence": 5, "start": 25.319, "end": 26.651, "text": "It's one house, not two."}
  ]
 }

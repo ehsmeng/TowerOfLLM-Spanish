@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 73,
  "audio": "00073 sus.mp3",
@@ -7,8 +7,8 @@
  "duration": 7.106,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.594},
-  {"kind": "target", "sentence": 0, "start": 2.135, "end": 4.11},
-  {"kind": "en", "sentence": 0, "start": 4.739, "end": 6.1}
+  {"kind": "head", "start": 0.0, "end": 0.594, "text": "sus"},
+  {"kind": "target", "sentence": 0, "start": 2.135, "end": 4.11, "text": "Juan está en casa con sus amigos."},
+  {"kind": "en", "sentence": 0, "start": 4.739, "end": 6.1, "text": "Juan is at home with his friends."}
  ]
 }

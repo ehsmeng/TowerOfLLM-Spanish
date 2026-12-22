@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 28,
  "audio": "00028 tiempo.mp3",
@@ -7,14 +7,14 @@
  "duration": 17.858,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.671},
-  {"kind": "target", "sentence": 0, "start": 2.255, "end": 3.339},
-  {"kind": "en", "sentence": 0, "start": 3.978, "end": 4.709},
-  {"kind": "target", "sentence": 1, "start": 5.845, "end": 6.564},
-  {"kind": "en", "sentence": 1, "start": 7.212, "end": 7.905},
-  {"kind": "target", "sentence": 2, "start": 8.94, "end": 10.168},
-  {"kind": "en", "sentence": 2, "start": 10.727, "end": 12.034},
-  {"kind": "target", "sentence": 3, "start": 13.002, "end": 14.781},
-  {"kind": "en", "sentence": 3, "start": 15.479, "end": 16.871}
+  {"kind": "head", "start": 0.0, "end": 0.671, "text": "tiempo"},
+  {"kind": "target", "sentence": 0, "start": 2.255, "end": 3.339, "text": "No tengo tiempo."},
+  {"kind": "en", "sentence": 0, "start": 3.978, "end": 4.709, "text": "I don't have time."},
+  {"kind": "target", "sentence": 1, "start": 5.845, "end": 6.564, "text": "¡Qué tiempo!"},
+  {"kind": "en", "sentence": 1, "start": 7.212, "end": 7.905, "text": "What weather!"},
+  {"kind": "target", "sentence": 2, "start": 8.94, "end": 10.168, "text": "¿Y el tiempo en Roma?"},
+  {"kind": "en", "sentence": 2, "start": 10.727, "end": 12.034, "text": "And how's the weather in Rome?"},
+  {"kind": "target", "sentence": 3, "start": 13.002, "end": 14.781, "text": "Aquí el tiempo está muy bien."},
+  {"kind": "en", "sentence": 3, "start": 15.479, "end": 16.871, "text": "The weather here is very nice."}
  ]
 }

@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 16,
  "audio": "00016 muy.mp3",
@@ -7,18 +7,18 @@
  "duration": 26.019,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.528},
-  {"kind": "target", "sentence": 0, "start": 2.129, "end": 3.174},
-  {"kind": "en", "sentence": 0, "start": 3.723, "end": 4.377},
-  {"kind": "target", "sentence": 1, "start": 5.511, "end": 6.122},
-  {"kind": "en", "sentence": 1, "start": 6.847, "end": 7.444},
-  {"kind": "target", "sentence": 2, "start": 8.495, "end": 9.628},
-  {"kind": "en", "sentence": 2, "start": 10.296, "end": 11.196},
-  {"kind": "target", "sentence": 3, "start": 12.334, "end": 14.171},
-  {"kind": "en", "sentence": 3, "start": 14.844, "end": 16.262},
-  {"kind": "target", "sentence": 4, "start": 17.33, "end": 18.305},
-  {"kind": "en", "sentence": 4, "start": 18.941, "end": 19.948},
-  {"kind": "target", "sentence": 5, "start": 21.126, "end": 22.641},
-  {"kind": "en", "sentence": 5, "start": 23.294, "end": 25.009}
+  {"kind": "head", "start": 0.0, "end": 0.528, "text": "muy"},
+  {"kind": "target", "sentence": 0, "start": 2.129, "end": 3.174, "text": "Estoy muy bien."},
+  {"kind": "en", "sentence": 0, "start": 3.723, "end": 4.377, "text": "I'm very well."},
+  {"kind": "target", "sentence": 1, "start": 5.511, "end": 6.122, "text": "¡Muy bien!"},
+  {"kind": "en", "sentence": 1, "start": 6.847, "end": 7.444, "text": "Very good!"},
+  {"kind": "target", "sentence": 2, "start": 8.495, "end": 9.628, "text": "Ella no está muy bien."},
+  {"kind": "en", "sentence": 2, "start": 10.296, "end": 11.196, "text": "She isn't very well."},
+  {"kind": "target", "sentence": 3, "start": 12.334, "end": 14.171, "text": "—¿Y Charlie? —Muy bien."},
+  {"kind": "en", "sentence": 3, "start": 14.844, "end": 16.262, "text": "\"And Charlie?\" \"Very well.\""},
+  {"kind": "target", "sentence": 4, "start": 17.33, "end": 18.305, "text": "Está muy bien aquí."},
+  {"kind": "en", "sentence": 4, "start": 18.941, "end": 19.948, "text": "He's doing very well here."},
+  {"kind": "target", "sentence": 5, "start": 21.126, "end": 22.641, "text": "Laura está muy bien en Madrid."},
+  {"kind": "en", "sentence": 5, "start": 23.294, "end": 25.009, "text": "Laura is doing very well in Madrid."}
  ]
 }

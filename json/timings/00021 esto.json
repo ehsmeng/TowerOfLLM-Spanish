@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 21,
  "audio": "00021 esto.mp3",
@@ -7,20 +7,20 @@
  "duration": 29.817,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.647},
-  {"kind": "target", "sentence": 0, "start": 2.229, "end": 3.129},
-  {"kind": "en", "sentence": 0, "start": 3.766, "end": 4.505},
-  {"kind": "target", "sentence": 1, "start": 5.576, "end": 7.829},
-  {"kind": "en", "sentence": 1, "start": 8.384, "end": 9.95},
-  {"kind": "target", "sentence": 2, "start": 10.876, "end": 11.972},
-  {"kind": "en", "sentence": 2, "start": 12.618, "end": 13.506},
-  {"kind": "target", "sentence": 3, "start": 14.569, "end": 15.698},
-  {"kind": "en", "sentence": 3, "start": 16.421, "end": 17.262},
-  {"kind": "target", "sentence": 4, "start": 18.374, "end": 19.748},
-  {"kind": "en", "sentence": 4, "start": 20.286, "end": 21.675},
-  {"kind": "target", "sentence": 5, "start": 22.722, "end": 23.619},
-  {"kind": "en", "sentence": 5, "start": 24.25, "end": 24.929},
-  {"kind": "target", "sentence": 6, "start": 25.957, "end": 27.219},
-  {"kind": "en", "sentence": 6, "start": 27.875, "end": 28.76}
+  {"kind": "head", "start": 0.0, "end": 0.647, "text": "esto"},
+  {"kind": "target", "sentence": 0, "start": 2.229, "end": 3.129, "text": "¿Qué es esto?"},
+  {"kind": "en", "sentence": 0, "start": 3.766, "end": 4.505, "text": "What is this?"},
+  {"kind": "target", "sentence": 1, "start": 5.576, "end": 7.829, "text": "—¿Qué es esto? —Es una casa."},
+  {"kind": "en", "sentence": 1, "start": 8.384, "end": 9.95, "text": "\"What is this?\" \"It's a house.\""},
+  {"kind": "target", "sentence": 2, "start": 10.876, "end": 11.972, "text": "Esto no está bien."},
+  {"kind": "en", "sentence": 2, "start": 12.618, "end": 13.506, "text": "This isn't right."},
+  {"kind": "target", "sentence": 3, "start": 14.569, "end": 15.698, "text": "Esto está muy bien."},
+  {"kind": "en", "sentence": 3, "start": 16.421, "end": 17.262, "text": "This is very good."},
+  {"kind": "target", "sentence": 4, "start": 18.374, "end": 19.748, "text": "¡Qué bien está esto!"},
+  {"kind": "en", "sentence": 4, "start": 20.286, "end": 21.675, "text": "How nice this is!"},
+  {"kind": "target", "sentence": 5, "start": 22.722, "end": 23.619, "text": "Esto es Madrid."},
+  {"kind": "en", "sentence": 5, "start": 24.25, "end": 24.929, "text": "This is Madrid."},
+  {"kind": "target", "sentence": 6, "start": 25.957, "end": 27.219, "text": "Esto no es una casa."},
+  {"kind": "en", "sentence": 6, "start": 27.875, "end": 28.76, "text": "This isn't a house."}
  ]
 }

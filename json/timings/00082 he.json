@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 82,
  "audio": "00082 he.mp3",
@@ -7,8 +7,8 @@
  "duration": 6.022,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.428},
-  {"kind": "target", "sentence": 0, "start": 1.958, "end": 3.042},
-  {"kind": "en", "sentence": 0, "start": 3.732, "end": 5.017}
+  {"kind": "head", "start": 0.0, "end": 0.428, "text": "he"},
+  {"kind": "target", "sentence": 0, "start": 1.958, "end": 3.042, "text": "Hoy no he hecho nada."},
+  {"kind": "en", "sentence": 0, "start": 3.732, "end": 5.017, "text": "I haven't done anything today."}
  ]
 }

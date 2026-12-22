@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 72,
  "audio": "00072 nos.mp3",
@@ -7,16 +7,16 @@
  "duration": 22.792,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.499},
-  {"kind": "target", "sentence": 0, "start": 2.102, "end": 3.272},
-  {"kind": "en", "sentence": 0, "start": 3.935, "end": 5.111},
-  {"kind": "target", "sentence": 1, "start": 6.202, "end": 7.217},
-  {"kind": "en", "sentence": 1, "start": 7.807, "end": 8.408},
-  {"kind": "target", "sentence": 2, "start": 9.536, "end": 10.968},
-  {"kind": "en", "sentence": 2, "start": 11.646, "end": 13.115},
-  {"kind": "target", "sentence": 3, "start": 14.15, "end": 15.471},
-  {"kind": "en", "sentence": 3, "start": 16.03, "end": 17.325},
-  {"kind": "target", "sentence": 4, "start": 18.434, "end": 19.928},
-  {"kind": "en", "sentence": 4, "start": 20.668, "end": 21.694}
+  {"kind": "head", "start": 0.0, "end": 0.499, "text": "nos"},
+  {"kind": "target", "sentence": 0, "start": 2.102, "end": 3.272, "text": "Nos fue muy bien."},
+  {"kind": "en", "sentence": 0, "start": 3.935, "end": 5.111, "text": "It went really well for us."},
+  {"kind": "target", "sentence": 1, "start": 6.202, "end": 7.217, "text": "Aquí nos tienes."},
+  {"kind": "en", "sentence": 1, "start": 7.807, "end": 8.408, "text": "Here we are."},
+  {"kind": "target", "sentence": 2, "start": 9.536, "end": 10.968, "text": "No nos fue bien en Londres."},
+  {"kind": "en", "sentence": 2, "start": 11.646, "end": 13.115, "text": "Things didn't go well for us in London."},
+  {"kind": "target", "sentence": 3, "start": 14.15, "end": 15.471, "text": "Nos fue bien a todos."},
+  {"kind": "en", "sentence": 3, "start": 16.03, "end": 17.325, "text": "It went well for all of us."},
+  {"kind": "target", "sentence": 4, "start": 18.434, "end": 19.928, "text": "Elena y yo nos queremos."},
+  {"kind": "en", "sentence": 4, "start": 20.668, "end": 21.694, "text": "Elena and I love each other."}
  ]
 }

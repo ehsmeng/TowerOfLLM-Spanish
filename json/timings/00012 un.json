@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "language": "es",
  "order": 12,
  "audio": "00012 un.mp3",
@@ -7,10 +7,10 @@
  "duration": 9.448,
  "method": "silence",
  "lines": [
-  {"kind": "head", "start": 0.0, "end": 0.409},
-  {"kind": "target", "sentence": 0, "start": 2.1, "end": 2.852},
-  {"kind": "en", "sentence": 0, "start": 3.489, "end": 4.006},
-  {"kind": "target", "sentence": 1, "start": 5.088, "end": 6.489},
-  {"kind": "en", "sentence": 1, "start": 7.078, "end": 8.423}
+  {"kind": "head", "start": 0.0, "end": 0.409, "text": "un"},
+  {"kind": "target", "sentence": 0, "start": 2.1, "end": 2.852, "text": "Es un libro."},
+  {"kind": "en", "sentence": 0, "start": 3.489, "end": 4.006, "text": "It's a book."},
+  {"kind": "target", "sentence": 1, "start": 5.088, "end": 6.489, "text": "Es un libro, no dos."},
+  {"kind": "en", "sentence": 1, "start": 7.078, "end": 8.423, "text": "It's one book, not two."}
  ]
 }
