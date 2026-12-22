@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "language": "es",
-  "source": "Tatoeba Spanish sentences (CC BY 2.0 FR); word counts only, course sentences are newly written",
+  "source": "Tatoeba Spanish sentences (CC BY 2.0 FR); word counts only",
   "words": [
     {
       "order": 1,
